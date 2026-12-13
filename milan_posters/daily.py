@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Pick 3 random catalog products + 3 different poster styles and write poster prompts.
+
+Usage: python3 daily.py [--date YYYY-MM-DD] [--seed N]
+Creates output/<date>/ with prompts.md, brief.json and product photos (pN/img*.jpg).
+Products are not repeated until the whole catalog has been used once.
+"""
+import argparse, datetime as dt, json, random, shutil, subprocess, sys, time, urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent
+CATALOG = ROOT / "data" / "catalog.json"
+HISTORY = ROOT / "data" / "history.json"
+STYLES = json.loads((ROOT / "styles.json").read_text())
+
+BRAND = {
+    "name": "MILAN POWER",
+    "tagline": "Commitment For Safety",
+    "since": "SINCE 1987",
+    "phone": "+91-7851058589",
+    "website": "milancables.com",
+    "email": "ashok.agr.milan@gmail.com",
+}
+ANGLES = [
+    "Trust and safety for every home",
+    "Built for professional electricians and contractors",
+    "Dealer favourite: quality that sells itself",
+    "Engineered in India, trusted since 1987",
+    "Premium quality at the right price",
+    "Long life, zero compromise",
+    "Power your projects with confidence",
+    "Smart choice for modern homes and offices",
+]
+FORMATS = ["4:5 portrait poster, 1080x1350 px"]
+
+
+def load_catalog() -> list[dict]:
+    stale = not CATALOG.exists() or time.time() - CATALOG.stat().st_mtime > 7 * 86400
+    if stale:
+        print("refreshing catalog from website ...")
+        try:
+            subprocess.run([sys.executable, str(ROOT / "catalog.py")], check=True)
+        except Exception as e:
+            if not CATALOG.exists():
+                raise
+            print("catalog refresh failed, using cached copy:", e)
+    return json.loads(CATALOG.read_text())["products"]
+
+
+def fetch(url: str, dest: Path) -> Path:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=60) as r, open(dest, "wb") as f:
+        shutil.copyfileobj(r, f)
+    return dest
+
+
+def shrink(path: Path, max_side: int = 1400) -> None:
+    """Keep photos light: max 1400 px, JPEG q90."""
+    from PIL import Image
+    im = Image.open(path)
+    im = im.convert("RGB")
+    im.thumbnail((max_side, max_side))
+    im.save(path, "JPEG", quality=90)
+
+
+def pick(products, history, rng):
+    used = {pid for day in history for pid in day["products"]}
+    pool = [p for p in products if p["id"] not in used]
+    if len(pool) < 3:  # whole catalog done -> start a new round
+        pool = products[:]
+    rng.shuffle(pool)
+    chosen, cats = [], set()
+    for p in pool:  # 3 different categories when possible
+        if p["category"] not in cats:
+            chosen.append(p); cats.add(p["category"])
+        if len(chosen) == 3:
+            break
+    for p in pool:
+        if len(chosen) == 3:
+            break
+        if p not in chosen:
+            chosen.append(p)
+    recent = set(history[-1]["styles"]) if history else set()
+    style_pool = [s for s in STYLES if s["id"] not in recent] or STYLES[:]
+    styles = rng.sample(style_pool, 3)
+    return chosen, styles
+
+
+def prompt_for(p, style, angle, n_imgs):
+    specs = "\n".join(f"  - {d}" for d in p["details"]) or "  - (no extra specifications listed)"
+    photos = ", ".join(f"img{i+1}.jpg" for i in range(n_imgs))
+    return f"""Create a clean, premium promotional poster for MILAN POWER, an Indian electrical brand, in the visual standard of a big multinational company (Schneider Electric, Siemens, Philips, Havells).
+
+FORMAT: {FORMATS[0]}, print-sharp, social-media ready.
+
+STYLE: {style['name']}
+- Look & feel: {style['look']}
+- Colour palette: {style['palette']}
+- Typography: {style['fonts']}
+- Logo version: {style['logo']}
+
+PRODUCT (use these real details exactly; do not invent specifications):
+- Product name: {p['title']}
+- Category: {p['category'].title()}
+- Product code: {p['code']}
+- Specifications:
+{specs}
+
+PRODUCT PHOTOS: {photos} (real catalog photos on white background). Use the first as the hero image; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+
+MUST INCLUDE:
+1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
+2. A "SINCE 1987" heritage badge/seal (e.g. "Trusted Since 1987" emblem).
+3. Headline: a short, powerful line about this product (theme: "{angle}"). Max 6 words.
+4. The product name and 3-5 key specifications from the list above, as clean readable points.
+5. Footer with contact: {BRAND['phone']} | {BRAND['website']}
+
+RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen."""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--date", default=dt.datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat())
+    ap.add_argument("--seed", type=int)
+    a = ap.parse_args()
+    products = load_catalog()
+    history = json.loads(HISTORY.read_text()) if HISTORY.exists() else []
+    history = [h for h in history if h["date"] != a.date]  # re-running a day replaces it
+    rng = random.Random(a.seed if a.seed is not None else f"{a.date}-{time.time()}")
+    chosen, styles = pick(products, history, rng)
+    angles = rng.sample(ANGLES, 3)
+
+    day = ROOT / "output" / a.date
+    if day.exists():
+        shutil.rmtree(day)
+    day.mkdir(parents=True)
+    brief, md = [], [f"# Milan Power — daily poster prompts — {a.date}\n"]
+    for i, (p, s, ang) in enumerate(zip(chosen, styles, angles), 1):
+        pdir = day / f"p{i}"
+        pdir.mkdir()
+        imgs = p["images"][:3]
+        for k, u in enumerate(imgs, 1):
+            shrink(fetch(u, pdir / f"img{k}.jpg"))
+        prompt = prompt_for(p, s, ang, len(imgs))
+        (pdir / "prompt.txt").write_text(prompt)
+        brief.append({"slot": i, "product": p, "style": s, "angle": ang,
+                      "photos": [f"p{i}/img{k}.jpg" for k in range(1, len(imgs) + 1)]})
+        md.append(f"## Poster {i}: {p['title']}\nStyle: **{s['name']}** · Catalog: {p['url']}\n\n```\n{prompt}\n```\n")
+    (day / "brief.json").write_text(json.dumps({"date": a.date, "brand": BRAND, "posters": brief}, ensure_ascii=False, indent=1))
+    (day / "prompts.md").write_text("\n".join(md))
+    history.append({"date": a.date, "products": [p["id"] for p in chosen], "styles": [s["id"] for s in styles]})
+    HISTORY.write_text(json.dumps(history, indent=1))
+    for b in brief:
+        print(f"p{b['slot']}: {b['product']['title']}  [{b['style']['name']}]")
+    print("output:", day)
+
+
+if __name__ == "__main__":
+    main()

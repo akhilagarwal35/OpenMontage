@@ -1,0 +1,3 @@
+# product photos are re-downloaded from the catalog; keep the repo small
+output/*/p*/img*.jpg
+__pycache__/
