@@ -127,11 +127,28 @@ MUST INCLUDE:
 RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen."""
 
 
+def reprompt(day: Path):
+    b = json.loads((day / "brief.json").read_text())
+    refs = json.loads((day / "refs" / "refs.json").read_text())
+    md = [f"# Milan Power — daily poster prompts — {b['date']}\n"]
+    for p, ref in zip(b["posters"], refs):
+        p["reference"] = ref
+        pr = prompt_for(p["product"], p["style"], p["angle"], len(p["photos"]), ref)
+        (day / f"p{p['slot']}" / "prompt.txt").write_text(pr)
+        md.append(f"## Poster {p['slot']}: {p['product']['title']}\nReference: {ref['file']} ({ref['url']}) · Catalog: {p['product']['url']}\n\n```\n{pr}\n```\n")
+    (day / "brief.json").write_text(json.dumps(b, ensure_ascii=False, indent=1))
+    (day / "prompts.md").write_text("\n".join(md))
+    print("prompts rewritten with references")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=dt.datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat())
     ap.add_argument("--seed", type=int)
+    ap.add_argument("--reprompt", action="store_true", help="rewrite today's prompts using refs/refs.json (after references.py --pick)")
     a = ap.parse_args()
+    if a.reprompt:
+        return reprompt(ROOT / "output" / a.date)
     products = load_catalog()
     history = json.loads(HISTORY.read_text()) if HISTORY.exists() else []
     history = [h for h in history if h["date"] != a.date]  # re-running a day replaces it

@@ -4,3 +4,7 @@
 # product photos are re-downloaded from the catalog; keep the repo small
 output/*/p*/img*
 __pycache__/
+# Pinterest reference images belong to other brands: keep only links (refs.json), not the images
+output/*/refs/*.jpg
+output/*/refs/candidates/
+output/*/refs/pins.json

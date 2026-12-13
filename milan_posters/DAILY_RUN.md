@@ -13,6 +13,14 @@ This picks 3 random products from 3 different categories. A product isn't repeat
 - `output/<date>/pN/img1.jpg …`: the real catalog photos
 - `output/<date>/refs/ref1.jpg … ref3.jpg` + `refs.json`: **3 design-reference posters**, taken first from the owner's `reference_library/` (images saved from Pinterest, never reused until all are used), else from Pinterest search (usually blocked) used as design references. Poster N follows refN.
 
+## 1a. Choose today's 3 design references (Pinterest)
+If `output/<date>/refs/refs.json` does not exist yet, `daily.py` has opened public Pinterest idea pages in a browser and saved ~30 trending posters as candidates. **Look at `output/<date>/refs/candidates_sheet.jpg`** (numbered) and at the 3 products, then pick one reference per product. Choose clean, professional product ads whose layout suits that product (shape, colour, indoor/outdoor), and 3 clearly different layouts. Skip art prints, collages, low-quality images and posters that are mostly text or price. Then:
+```bash
+python3 references.py output/<date> --pick A B C   # A for p1, B for p2, C for p3
+python3 daily.py --reprompt                          # rewrites the prompts with the references
+```
+If Pinterest could not be opened, continue with the style library and mention it in the final message.
+
 ## 1b. Upscale photos (AI, free, on this machine)
 ```bash
 pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu 2>/dev/null

@@ -2,7 +2,8 @@
 """Pick 3 design-reference posters per day.
 
 First choice: the owner's own library, reference_library/ (poster images saved from Pinterest).
-Fallback: Pinterest search (Pinterest usually blocks automated access with 403).
+Otherwise: open public Pinterest idea pages in a browser, save ~30 trending posters as
+candidates + a numbered sheet; Claude looks at the sheet and picks 3 with --pick A B C.
 
 Usage: python3 references.py output/<date>     (daily.py calls this automatically)
 Writes output/<date>/refs/ref1.jpg … ref3.jpg and refs/refs.json (pin link, title, saves).
@@ -13,37 +14,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 HIST = ROOT / "data" / "ref_history.json"
-TOPICS = [
-    "product promotional poster design", "creative product advertising poster",
-    "electrical product poster design", "led light advertisement poster",
-    "minimal product poster social media", "home appliance ad poster design",
-    "lighting product ad creative", "product launch poster design",
-    "premium product poster layout", "brand product social media post design",
-    "fan advertisement poster", "switch board product poster",
-    "cable wire advertisement poster", "3d product advertising poster",
-]
-UA = {"User-Agent": "Mozilla/5.0", "Accept": "application/json", "X-Requested-With": "XMLHttpRequest"}
-
-
-def search(query: str, n: int = 50) -> list[dict]:
-    data = json.dumps({"options": {"query": query, "scope": "pins", "page_size": n}, "context": {}})
-    url = ("https://www.pinterest.com/resource/BaseSearchResource/get/?source_url="
-           + urllib.parse.quote(f"/search/pins/?q={query}") + "&data=" + urllib.parse.quote(data))
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
-        res = json.load(r)["resource_response"]["data"]["results"]
-    pins = []
-    for p in res:
-        img = (p.get("images") or {}).get("orig") or {}
-        if not img.get("url") or p.get("videos") or p.get("is_promoted"):
-            continue
-        if img.get("height", 0) < img.get("width", 1) * 0.9:  # posters are portrait/square
-            continue
-        stats = (p.get("aggregated_pin_data") or {}).get("aggregated_stats") or {}
-        pins.append({"id": str(p["id"]), "url": f"https://www.pinterest.com/pin/{p['id']}/",
-                     "title": (p.get("grid_title") or p.get("title") or "").strip(),
-                     "image": img["url"], "saves": stats.get("saves") or p.get("repin_count") or 0,
-                     "topic": query})
-    return pins
 
 
 LIB = ROOT / "reference_library"
@@ -66,34 +36,81 @@ def main(day: Path, k: int = 3, seed=None) -> list[dict]:
     lib = from_library(used, rng)
     if len(lib) >= k:
         return save(day, lib[:k], used)
-    topics = rng.sample(TOPICS, 4)
-    pool = []
-    for t in topics:
-        try:
-            pool += [p for p in search(t) if p["id"] not in used]
-        except Exception as e:
-            print("pinterest search failed:", t, e)
-    if not pool:
-        raise RuntimeError("no Pinterest references found")
-    pool.sort(key=lambda p: -p["saves"])  # trending = most saved
-    top = pool[:24]
-    rng.shuffle(top)
-    chosen, seen_topics = [], set()
-    for p in top:  # different search topics when possible
-        if p["topic"] not in seen_topics or len(top) < 6:
-            chosen.append(p); seen_topics.add(p["topic"])
-        if len(chosen) == k:
+    return candidates(day, used, rng)
+
+
+IDEA_PAGES = [
+    "https://www.pinterest.com/ideas/led-lights-advertisement/931619598475/",
+    "https://www.pinterest.com/ideas/led-bulb-advertisement/911257203444/",
+    "https://www.pinterest.com/ideas/lamp-poster-design/935173004246/",
+    "https://www.pinterest.com/ideas/fan-advertisement-poster/933381511142/",
+    "https://www.pinterest.com/ideas/electric-wires-and-cables-advertisement/949605239243/",
+    "https://www.pinterest.com/ideas/modern-electrician-ad-design/951544894200/",
+    "https://www.pinterest.com/ideas/electricity-design-poster/953753648361/",
+]
+
+
+def candidates(day: Path, used: set, rng, n_pages=3, max_c=30) -> list[dict]:
+    """Open public Pinterest idea pages in a browser; save up to 30 trending posters as candidates
+    plus a numbered contact sheet. Claude then picks the 3 that fit the day's products
+    (python3 references.py output/<date> --pick A B C)."""
+    import subprocess
+    from io import BytesIO
+    from PIL import Image, ImageDraw
+    pages = rng.sample(IDEA_PAGES, n_pages)
+    tmp = day / "refs" / "pins.json"
+    tmp.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["node", str(ROOT / "pinterest_grab.mjs"), str(tmp), *pages], check=True, timeout=300)
+    pins, seen = [], set()
+    for x in json.loads(tmp.read_text()):
+        if x["src"] in seen or x["src"] in used:
+            continue
+        seen.add(x["src"])
+        pins.append(x)
+    pins.sort(key=lambda x: x["rank"])  # top of the page = trending
+    cdir = day / "refs" / "candidates"
+    cdir.mkdir(parents=True, exist_ok=True)
+    keep = []
+    for x in pins:
+        if len(keep) >= max_c:
             break
-    return save(day, chosen, used)
+        try:
+            req = urllib.request.Request(x["src"], headers={"User-Agent": "Mozilla/5.0"})
+            im = Image.open(BytesIO(urllib.request.urlopen(req, timeout=40).read())).convert("RGB")
+        except Exception:
+            continue
+        im.save(cdir / f"c{len(keep):02d}.jpg", quality=90)
+        keep.append({"id": x["src"], "url": x["page"], "image": x["src"], "title": "", "topic": "pinterest-ideas",
+                     "candidate": f"refs/candidates/c{len(keep):02d}.jpg"})
+    (day / "refs" / "candidates.json").write_text(json.dumps(keep, indent=1))
+    cols, tw, th = 6, 220, 300
+    sheet = Image.new("RGB", (cols * tw, ((len(keep) + cols - 1) // cols) * th), "white")
+    d = ImageDraw.Draw(sheet)
+    for i in range(len(keep)):
+        im = Image.open(cdir / f"c{i:02d}.jpg"); im.thumbnail((tw - 6, th - 6))
+        x0, y0 = (i % cols) * tw, (i // cols) * th
+        sheet.paste(im, (x0 + 3, y0 + 3)); d.rectangle((x0, y0, x0 + 34, y0 + 22), fill="red"); d.text((x0 + 6, y0 + 5), str(i), fill="white")
+    sheet.save(day / "refs" / "candidates_sheet.jpg", quality=85)
+    print(f"{len(keep)} candidates -> refs/candidates_sheet.jpg ; now pick 3: python3 references.py {day} --pick A B C")
+    return []
 
 
-def save(day: Path, chosen: list[dict], used: set) -> list[dict]:
+def pick(day: Path, nums: list[int]) -> list[dict]:
+    cands = json.loads((day / "refs" / "candidates.json").read_text())
+    used = set(json.loads(HIST.read_text())) if HIST.exists() else set()
+    chosen = [dict(cands[n], image=str(day / cands[n]["candidate"]), topic="library") for n in nums]
+    for c in chosen:
+        c["topic"] = "pinterest-ideas"
+    return save(day, chosen, used, local=True)
+
+
+def save(day: Path, chosen: list[dict], used: set, local=False) -> list[dict]:
     from PIL import Image
     out = day / "refs"
     out.mkdir(parents=True, exist_ok=True)
     for i, p in enumerate(chosen, 1):
         dest = out / f"ref{i}.jpg"
-        if p["topic"] == "library":
+        if local or p["topic"] == "library":
             Image.open(p["image"]).convert("RGB").save(dest, quality=92)
         else:
             req = urllib.request.Request(p["image"], headers={"User-Agent": "Mozilla/5.0"})
@@ -107,4 +124,8 @@ def save(day: Path, chosen: list[dict], used: set) -> list[dict]:
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]).resolve())
+    day = Path(sys.argv[1]).resolve()
+    if "--pick" in sys.argv:
+        pick(day, [int(n) for n in sys.argv[sys.argv.index("--pick") + 1:]])
+    else:
+        main(day)
