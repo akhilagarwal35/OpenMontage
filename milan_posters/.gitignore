@@ -2,5 +2,5 @@
 !output/
 !assets/logo_*.png
 # product photos are re-downloaded from the catalog; keep the repo small
-output/*/p*/img*.jpg
+output/*/p*/img*
 __pycache__/

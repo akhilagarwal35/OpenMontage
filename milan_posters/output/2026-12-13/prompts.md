@@ -29,14 +29,15 @@ PRODUCT (use these real details exactly; do not invent specifications):
   - Country of Origin: India
   - Warranty: 9 months
 
-PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos on white background). Use the first as the hero image; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos, AI-upscaled 2x as imgN_hd.jpg; background-free cut-outs as imgN_cut.png). The product is the HERO: make it big and clearly highlighted (soft glow, spotlight, shadow or pedestal behind the cut-out). Use the first clean shot as hero; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
 
 MUST INCLUDE:
 1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
-2. A "SINCE 1987" heritage badge/seal (e.g. "Trusted Since 1987" emblem).
-3. Headline: a short, powerful line about this product (theme: "Trust and safety for every home"). Max 6 words.
-4. The product name and 3-5 key specifications from the list above, as clean readable points.
-5. Footer with contact: +91-7851058589 | milancables.com
+2. The official "since 1987 / सालों का अटूट विश्वास" badge (assets/badge_1987.png), used as-is, never redrawn.
+3. AAROHI, the Milan Power brand ambassador (assets/aarohi.jpg / aarohi_cutout.png): small, max ~12% of the poster area, e.g. a round portrait in a corner with a one-line recommendation ("Aarohi recommends" / a short quote). She must never cover or compete with the product.
+4. Headline: a short, powerful line about this product (theme: "Trust and safety for every home"). Max 6 words.
+5. The product name and 3-5 key specifications from the list above, as clean readable points.
+6. Footer with website only: milancables.com. NO phone or mobile number anywhere.
 
 RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen.
 ```
@@ -64,14 +65,15 @@ PRODUCT (use these real details exactly; do not invent specifications):
   - - 6 COLOUR AVAILABLE
   - - 2 Years Warranty
 
-PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos on white background). Use the first as the hero image; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos, AI-upscaled 2x as imgN_hd.jpg; background-free cut-outs as imgN_cut.png). The product is the HERO: make it big and clearly highlighted (soft glow, spotlight, shadow or pedestal behind the cut-out). Use the first clean shot as hero; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
 
 MUST INCLUDE:
 1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
-2. A "SINCE 1987" heritage badge/seal (e.g. "Trusted Since 1987" emblem).
-3. Headline: a short, powerful line about this product (theme: "Engineered in India, trusted since 1987"). Max 6 words.
-4. The product name and 3-5 key specifications from the list above, as clean readable points.
-5. Footer with contact: +91-7851058589 | milancables.com
+2. The official "since 1987 / सालों का अटूट विश्वास" badge (assets/badge_1987.png), used as-is, never redrawn.
+3. AAROHI, the Milan Power brand ambassador (assets/aarohi.jpg / aarohi_cutout.png): small, max ~12% of the poster area, e.g. a round portrait in a corner with a one-line recommendation ("Aarohi recommends" / a short quote). She must never cover or compete with the product.
+4. Headline: a short, powerful line about this product (theme: "Engineered in India, trusted since 1987"). Max 6 words.
+5. The product name and 3-5 key specifications from the list above, as clean readable points.
+6. Footer with website only: milancables.com. NO phone or mobile number anywhere.
 
 RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen.
 ```
@@ -100,14 +102,15 @@ PRODUCT (use these real details exactly; do not invent specifications):
   - Longer Durability
   - Heavy Quality
 
-PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos on white background). Use the first as the hero image; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos, AI-upscaled 2x as imgN_hd.jpg; background-free cut-outs as imgN_cut.png). The product is the HERO: make it big and clearly highlighted (soft glow, spotlight, shadow or pedestal behind the cut-out). Use the first clean shot as hero; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
 
 MUST INCLUDE:
 1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
-2. A "SINCE 1987" heritage badge/seal (e.g. "Trusted Since 1987" emblem).
-3. Headline: a short, powerful line about this product (theme: "Premium quality at the right price"). Max 6 words.
-4. The product name and 3-5 key specifications from the list above, as clean readable points.
-5. Footer with contact: +91-7851058589 | milancables.com
+2. The official "since 1987 / सालों का अटूट विश्वास" badge (assets/badge_1987.png), used as-is, never redrawn.
+3. AAROHI, the Milan Power brand ambassador (assets/aarohi.jpg / aarohi_cutout.png): small, max ~12% of the poster area, e.g. a round portrait in a corner with a one-line recommendation ("Aarohi recommends" / a short quote). She must never cover or compete with the product.
+4. Headline: a short, powerful line about this product (theme: "Premium quality at the right price"). Max 6 words.
+5. The product name and 3-5 key specifications from the list above, as clean readable points.
+6. Footer with website only: milancables.com. NO phone or mobile number anywhere.
 
 RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen.
 ```
