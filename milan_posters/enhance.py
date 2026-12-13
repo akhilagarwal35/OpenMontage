@@ -51,9 +51,10 @@ def cutout(im: Image.Image, session) -> Image.Image:
     from rembg import remove
     small = im.copy(); small.thumbnail((1600, 1600))
     mask = remove(small, session=session, only_mask=True).resize(im.size, Image.LANCZOS)
-    mask = mask.filter(ImageFilter.GaussianBlur(0.8))
+    mask = mask.point(lambda v: 0 if v < 24 else v).filter(ImageFilter.GaussianBlur(0.8))
     rgba = im.convert("RGBA"); rgba.putalpha(mask)
-    return rgba.crop(rgba.getbbox() or (0, 0, *im.size))
+    solid = mask.point(lambda v: 255 if v > 40 else 0)  # crop to the real product, ignore faint noise
+    return rgba.crop(solid.getbbox() or (0, 0, *im.size))
 
 
 def main(day: Path):
