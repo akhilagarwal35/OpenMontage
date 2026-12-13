@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Pick 3 trending product-promotion posters from Pinterest as daily design references.
+"""Pick 3 design-reference posters per day.
+
+First choice: the owner's own library, reference_library/ (poster images saved from Pinterest).
+Fallback: Pinterest search (Pinterest usually blocks automated access with 403).
 
 Usage: python3 references.py output/<date>     (daily.py calls this automatically)
 Writes output/<date>/refs/ref1.jpg … ref3.jpg and refs/refs.json (pin link, title, saves).
@@ -43,9 +46,26 @@ def search(query: str, n: int = 50) -> list[dict]:
     return pins
 
 
+LIB = ROOT / "reference_library"
+
+
+def from_library(used: set, rng) -> list[dict]:
+    """Owner-curated references: poster images saved from Pinterest into reference_library/."""
+    files = sorted(f for f in LIB.glob("*") if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"))
+    fresh = [f for f in files if f"lib:{f.name}" not in used]
+    if len(fresh) < 3:  # whole library used once -> start a new round
+        fresh = files
+    rng.shuffle(fresh)
+    return [{"id": f"lib:{f.name}", "url": f"reference_library/{f.name}", "title": f.stem,
+             "image": str(f), "saves": 0, "topic": "library"} for f in fresh]
+
+
 def main(day: Path, k: int = 3, seed=None) -> list[dict]:
     rng = random.Random(seed or time.time())
     used = set(json.loads(HIST.read_text())) if HIST.exists() else set()
+    lib = from_library(used, rng)
+    if len(lib) >= k:
+        return save(day, lib[:k], used)
     topics = rng.sample(TOPICS, 4)
     pool = []
     for t in topics:
@@ -64,11 +84,20 @@ def main(day: Path, k: int = 3, seed=None) -> list[dict]:
             chosen.append(p); seen_topics.add(p["topic"])
         if len(chosen) == k:
             break
+    return save(day, chosen, used)
+
+
+def save(day: Path, chosen: list[dict], used: set) -> list[dict]:
+    from PIL import Image
     out = day / "refs"
     out.mkdir(parents=True, exist_ok=True)
     for i, p in enumerate(chosen, 1):
-        req = urllib.request.Request(p["image"], headers={"User-Agent": "Mozilla/5.0"})
-        (out / f"ref{i}.jpg").write_bytes(urllib.request.urlopen(req, timeout=60).read())
+        dest = out / f"ref{i}.jpg"
+        if p["topic"] == "library":
+            Image.open(p["image"]).convert("RGB").save(dest, quality=92)
+        else:
+            req = urllib.request.Request(p["image"], headers={"User-Agent": "Mozilla/5.0"})
+            dest.write_bytes(urllib.request.urlopen(req, timeout=60).read())
         p["file"] = f"refs/ref{i}.jpg"
     (out / "refs.json").write_text(json.dumps(chosen, ensure_ascii=False, indent=1))
     HIST.write_text(json.dumps(sorted(used | {p["id"] for p in chosen})))

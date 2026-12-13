@@ -11,7 +11,7 @@ This picks 3 random products from 3 different categories. A product isn't repeat
 - `output/<date>/prompts.md`: the 3 poster prompts (also `pN/prompt.txt`)
 - `output/<date>/brief.json`: product data, style and headline angle per poster
 - `output/<date>/pN/img1.jpg …`: the real catalog photos
-- `output/<date>/refs/ref1.jpg … ref3.jpg` + `refs.json`: **3 trending Pinterest posters** (most-saved pins, never reused) used as design references. Poster N follows refN.
+- `output/<date>/refs/ref1.jpg … ref3.jpg` + `refs.json`: **3 design-reference posters**, taken first from the owner's `reference_library/` (images saved from Pinterest, never reused until all are used), else from Pinterest search (usually blocked) used as design references. Poster N follows refN.
 
 ## 1b. Upscale photos (AI, free, on this machine)
 ```bash
