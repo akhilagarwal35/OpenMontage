@@ -2,10 +2,10 @@
 
 Every day this system:
 1. Reads the Milan Power digital catalog (https://milanweb.softwaredukaan.in/, 262 products).
-2. Picks **3 random products** from different categories. No product repeats until the whole catalog has been used.
+2. Picks **3 trending Pinterest product posters** as design references (`references.py`), and **3 random products** from different categories. No product repeats until the whole catalog has been used.
 3. Writes **3 separate poster prompts**, each in a different style from a library of 12 (Corporate White, Royal Purple, Dark Tech, Swiss Grid, Blueprint, Diagonal Energy, Copper Luxe, Editorial, Split Panel, Glass Gradient, Infographic, Monochrome).
 4. Product photos are AI-upscaled (Real-ESRGAN) and cut out (`enhance.py`).
-5. Claude designs and renders **3 promotional posters**: logo, the official since-1987 badge, Aarohi (brand ambassador) posing like a model next to the product, strongly highlighted product photos, real catalog specs and the website (no phone number).
+5. Claude designs and renders **3 promotional posters**: logo, the official since-1987 badge, Aarohi (brand ambassador) as a model where the reference suits one, strongly highlighted product photos, real catalog specs and the website (no phone number).
 6. Saves them to `output/<date>/` and updates **[GALLERY.md](GALLERY.md)**.
 
 | File | Purpose |
@@ -13,6 +13,7 @@ Every day this system:
 | `catalog.py` | Scrapes the catalog → `data/catalog.json` (auto-refreshes weekly) |
 | `daily.py` | Picks products and styles, writes prompts, downloads photos |
 | `styles.json` | The 12 poster styles (add more any time) |
+| `references.py` | Picks 3 trending Pinterest posters as daily design references |
 | `enhance.py` | AI upscale (2x) + background removal of product photos |
 | `render.mjs` | Turns `poster.html` into a 2160×2700 `poster.jpg` |
 | `gallery.py` | Rebuilds `GALLERY.md` |

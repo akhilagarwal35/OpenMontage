@@ -11,6 +11,7 @@ This picks 3 random products from 3 different categories. A product isn't repeat
 - `output/<date>/prompts.md`: the 3 poster prompts (also `pN/prompt.txt`)
 - `output/<date>/brief.json`: product data, style and headline angle per poster
 - `output/<date>/pN/img1.jpg …`: the real catalog photos
+- `output/<date>/refs/ref1.jpg … ref3.jpg` + `refs.json`: **3 trending Pinterest posters** (most-saved pins, never reused) used as design references. Poster N follows refN.
 
 ## 1b. Upscale photos (AI, free, on this machine)
 ```bash
@@ -25,7 +26,8 @@ For each `pN`, read `pN/prompt.txt` and **look at every `pN/img*.jpg`** before d
 - Canvas is exactly **1080×1350**. Set `html,body{width:1080px;height:1350px;overflow:hidden}` and use absolute positioning or a fixed grid. Nothing may overflow.
 - Logo: `../../../assets/logo_purple.png` on light backgrounds, `../../../assets/logo_white.png` on dark or purple ones. Never stretch it.
 - **Badge:** always the owner's official badge `../../../assets/badge_1987.png` ("since 1987 / सालों का अटूट विश्वास"). Use it as-is (width 150–200 px). Never draw your own 1987 seal.
-- **Aarohi = brand model** (owner's rule): use her like a model in a big-brand ad, standing next to / presenting the product. Full-body standing cut-out `../../../assets/aarohi_model_full.png` (best on light posters, beside the product) or head-and-shoulders cut-out `../../../assets/aarohi_model_half.png` (rising from the bottom edge of a panel, works on dark/purple too). Size about 25–40% of the poster height, at the side, with a soft floor shadow (`filter: drop-shadow`) and a small speech bubble: one-line opinion quote + "— AAROHI, MILAN POWER". She must never cover the product or be bigger/brighter than it. Never cut off her face or feet at a container edge. Vary her side, crop (full/half) and quote every day; quotes are opinions ("My pick for…"), not new facts. Don't use the small round-portrait style any more.
+- **Design reference (owner's rule):** before designing poster N, LOOK at `refs/refN.jpg`. Recreate its layout, composition, background treatment, graphic effects, typography mood and energy for the Milan Power product. Never copy its brand, logo, text, people or photos: only the design idea. Brand colours (purple) can replace the reference colours when that looks better. If there are no refs today, use the style from `styles.json`.
+- **Aarohi is optional** (owner's rule): use her like a model in a brand ad **only when the reference poster has a person or model**, or when a model clearly suits that layout; otherwise make the poster without her. When used: full-body standing cut-out `../../../assets/aarohi_model_full.png` or head-and-shoulders `../../../assets/aarohi_model_half.png`, about 25–40% of poster height, at the side, soft floor shadow, small speech-bubble opinion quote + "— AAROHI, MILAN POWER". Never covering the product or bigger than it; face and feet never cut off.
 - **NO phone or mobile number anywhere.** Footer: `milancables.com` only.
 - Must include the product name and 3–5 real specs.
 - **Product = hero, strongly highlighted** (owner's rule): the biggest, brightest thing on the poster, at least ~45% of the poster width. Use the `_cut.png` on a bright halo/spotlight (radial gradient), plus light rays (`repeating-conic-gradient` with a radial mask) or a pedestal, a soft floor shadow, and `filter: drop-shadow(0 30px 28px rgba(0,0,0,.35)) drop-shadow(0 0 30px <light glow>)`. Make sure the product is never cut off by a container edge (check its full size: cut-outs are cropped tight). If a `_cut.png` is bad (white product on white, lifestyle photo, half-transparent), use the `_hd.jpg` inside a white card with the same glow.
@@ -38,7 +40,7 @@ For each `pN`, read `pN/prompt.txt` and **look at every `pN/img*.jpg`** before d
 ```bash
 node render.mjs output/<date>
 ```
-This writes `pN/poster.jpg` (2160×2700, sharp enough for print and WhatsApp). **Open each poster.jpg (resize to ~540 px wide to view) and check it**: no overlapping text, product not cut off or floating oddly, product clearly the hero, logo + official badge + Aarohi as model (face and feet not cut) visible, product bigger and brighter than Aarohi, no phone number, no empty areas, all text readable. Fix the HTML and re-render until all 3 are clean.
+This writes `pN/poster.jpg` (2160×2700, sharp enough for print and WhatsApp). **Open each poster.jpg (resize to ~540 px wide to view) and check it**: no overlapping text, product not cut off or floating oddly, product clearly the hero, logo + official badge visible, layout clearly follows its reference, Aarohi only where the reference suits a model (face and feet not cut), product bigger and brighter than everything else, no phone number, no empty areas, all text readable. Fix the HTML and re-render until all 3 are clean.
 
 ## 4. Save
 Add the day to the gallery and commit (product photos are git-ignored):

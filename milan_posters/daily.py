@@ -86,14 +86,22 @@ def pick(products, history, rng):
     return chosen, styles
 
 
-def prompt_for(p, style, angle, n_imgs):
+def prompt_for(p, style, angle, n_imgs, ref=None):
+    ref_block = ""
+    if ref:
+        ref_block = f"""DESIGN REFERENCE (today's trending Pinterest poster): {ref['file']}  ({ref['url']})
+- Study it closely and recreate its LAYOUT, composition, visual effects, typography mood and energy for this Milan Power product: same kind of hero placement, background treatment, text blocks and graphic devices.
+- Do NOT copy its brand, logo, text, people or photos; only the design idea. Use Milan Power content only.
+- Use Aarohi (model) ONLY if the reference uses a person/model or clearly benefits from one; otherwise make the poster without a model.
+
+"""
     specs = "\n".join(f"  - {d}" for d in p["details"]) or "  - (no extra specifications listed)"
     photos = ", ".join(f"img{i+1}.jpg" for i in range(n_imgs))
     return f"""Create a clean, premium promotional poster for MILAN POWER, an Indian electrical brand, in the visual standard of a big multinational company (Schneider Electric, Siemens, Philips, Havells).
 
 FORMAT: {FORMATS[0]}, print-sharp, social-media ready.
 
-STYLE: {style['name']}
+{ref_block}STYLE (brand palette and fallback): {style['name']}
 - Look & feel: {style['look']}
 - Colour palette: {style['palette']}
 - Typography: {style['fonts']}
@@ -111,7 +119,7 @@ PRODUCT PHOTOS: {photos} (real catalog photos, AI-upscaled 2x as imgN_hd.jpg; ba
 MUST INCLUDE:
 1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
 2. The official "since 1987 / सालों का अटूट विश्वास" badge (assets/badge_1987.png), used as-is, never redrawn.
-3. AAROHI, the Milan Power brand ambassador, used like a model in a brand ad: a background-free cut-out of her standing next to / presenting the product (assets/aarohi_model_full.png = full-body standing, assets/aarohi_model_half.png = head-and-shoulders rising from the bottom edge), with a soft floor shadow and a small speech bubble with a one-line opinion quote + "— AAROHI, MILAN POWER". She takes about 25-40% of the poster height, stands at the side, and never covers the product. The product must stay the biggest, brightest element.
+3. AAROHI, the Milan Power brand ambassador, is OPTIONAL: use her like a model in a brand ad (assets/aarohi_model_full.png full-body standing, or assets/aarohi_model_half.png head-and-shoulders) only when the design reference uses a model or it clearly suits the poster; otherwise no model. When used: about 25-40% of the poster height, at the side, never covering the product and never bigger than it, with a small speech-bubble quote.
 4. Headline: a short, powerful line about this product (theme: "{angle}"). Max 6 words.
 5. The product name and 3-5 key specifications from the list above, as clean readable points.
 6. Footer with website only: {BRAND['website']}. NO phone or mobile number anywhere.
@@ -135,6 +143,12 @@ def main():
     if day.exists():
         shutil.rmtree(day)
     day.mkdir(parents=True)
+    refs = []
+    try:
+        import references
+        refs = references.main(day, 3)
+    except Exception as e:
+        print("WARNING: no Pinterest references today, using style library only:", e)
     brief, md = [], [f"# Milan Power — daily poster prompts — {a.date}\n"]
     for i, (p, s, ang) in enumerate(zip(chosen, styles, angles), 1):
         pdir = day / f"p{i}"
@@ -142,11 +156,13 @@ def main():
         imgs = p["images"][:3]
         for k, u in enumerate(imgs, 1):
             shrink(fetch(u, pdir / f"img{k}.jpg"))
-        prompt = prompt_for(p, s, ang, len(imgs))
+        ref = refs[i - 1] if len(refs) >= i else None
+        prompt = prompt_for(p, s, ang, len(imgs), ref)
         (pdir / "prompt.txt").write_text(prompt)
-        brief.append({"slot": i, "product": p, "style": s, "angle": ang,
+        brief.append({"slot": i, "product": p, "style": s, "angle": ang, "reference": ref,
                       "photos": [f"p{i}/img{k}.jpg" for k in range(1, len(imgs) + 1)]})
-        md.append(f"## Poster {i}: {p['title']}\nStyle: **{s['name']}** · Catalog: {p['url']}\n\n```\n{prompt}\n```\n")
+        refline = f" · Reference: [{ref['title'] or 'Pinterest pin'}]({ref['url']})" if ref else ""
+        md.append(f"## Poster {i}: {p['title']}\nStyle: **{s['name']}**{refline} · Catalog: {p['url']}\n\n```\n{prompt}\n```\n")
     (day / "brief.json").write_text(json.dumps({"date": a.date, "brand": BRAND, "posters": brief}, ensure_ascii=False, indent=1))
     (day / "prompts.md").write_text("\n".join(md))
     history.append({"date": a.date, "products": [p["id"] for p in chosen], "styles": [s["id"] for s in styles]})
