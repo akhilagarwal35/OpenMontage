@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:#FBF6EF;font-family:Lato,sans-serif;color:#3B2416;position:relative}
+.frame{position:absolute;inset:28px;border:1.5px solid #B87333;opacity:.55}
+.frame2{position:absolute;inset:38px;border:1px solid #B87333;opacity:.25}
+.top{position:absolute;top:74px;left:84px;right:84px;display:flex;justify-content:space-between;align-items:center}
+.top img{height:118px}
+.seal{width:150px;height:150px}
+.kicker{position:absolute;top:262px;left:84px;font-size:19px;letter-spacing:6px;color:#B87333;font-weight:700;text-transform:uppercase}
+h1{position:absolute;top:298px;left:80px;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:96px;line-height:.98;color:#3B2416}
+h1 em{font-style:italic;font-weight:500;background:linear-gradient(100deg,#8a4f1f,#d49155 45%,#8a4f1f);-webkit-background-clip:text;color:transparent}
+.rule{position:absolute;top:516px;left:84px;width:120px;height:3px;background:linear-gradient(90deg,#B87333,#e2a66b)}
+.stage{position:absolute;top:470px;right:40px;width:640px;height:560px}
+.glow{position:absolute;left:50%;top:48%;width:560px;height:560px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,#f3dcc1 0%,#f7eadb 45%,rgba(251,246,239,0) 70%)}
+.pedestal{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);width:470px;height:70px;border-radius:50%;background:radial-gradient(ellipse at center,#d9a676 0%,#b87333 55%,#7a4620 100%);box-shadow:0 18px 40px rgba(59,36,22,.28)}
+.pedestal::after{content:"";position:absolute;inset:8px 18px auto;height:22px;border-radius:50%;background:linear-gradient(#f0caa2,#c58550)}
+.hero{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:520px;mix-blend-mode:multiply}
+.name{position:absolute;top:560px;left:84px;width:360px}
+.name .code{font-size:15px;letter-spacing:3px;color:#B87333;font-weight:700}
+.name h2{font-size:34px;font-weight:900;line-height:1.12;margin-top:8px;color:#3B2416}
+.specs{position:absolute;top:700px;left:84px;width:380px;list-style:none}
+.specs li{display:flex;gap:16px;align-items:baseline;padding:13px 0;border-bottom:1px solid rgba(184,115,51,.3);font-size:21px;line-height:1.3}
+.specs b{min-width:118px;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:#B87333}
+.insets{position:absolute;left:84px;right:84px;top:1052px;display:flex;gap:22px;align-items:center}
+.insets .ph{width:190px;height:126px;border-radius:6px;overflow:hidden;border:2px solid #B87333}
+.insets .ph img{width:100%;height:100%;object-fit:cover}
+.insets p{flex:1;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:30px;line-height:1.2;color:#3B2416;padding-left:10px}
+.insets p span{color:#6B2391;font-style:normal;font-weight:700}
+.foot{position:absolute;left:28px;right:28px;bottom:28px;height:92px;background:#3B2416;display:flex;justify-content:space-between;align-items:center;padding:0 56px;color:#FBF6EF;font-size:22px;letter-spacing:1px}
+.foot .dot{color:#d49155;margin:0 14px}
+.foot strong{color:#e9b27b;letter-spacing:4px;font-size:16px}
+</style></head><body>
+<div class="frame"></div><div class="frame2"></div>
+<div class="top">
+  <img src="../../../assets/logo_purple.png" alt="Milan Power">
+  <svg class="seal" viewBox="0 0 200 200">
+    <defs>
+      <linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2a66b"/><stop offset=".5" stop-color="#B87333"/><stop offset="1" stop-color="#7a4620"/></linearGradient>
+      <path id="arc" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/>
+    </defs>
+    <circle cx="100" cy="100" r="96" fill="url(#cu)"/>
+    <circle cx="100" cy="100" r="86" fill="none" stroke="#FBF6EF" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <circle cx="100" cy="100" r="56" fill="#FBF6EF"/>
+    <text font-family="Lato" font-weight="900" font-size="15" letter-spacing="4" fill="#FBF6EF"><textPath href="#arc" startOffset="2%">TRUSTED QUALITY · MILAN POWER ·</textPath></text>
+    <text x="100" y="92" text-anchor="middle" font-family="Lato" font-weight="700" font-size="13" letter-spacing="3" fill="#B87333">SINCE</text>
+    <text x="100" y="124" text-anchor="middle" font-family="Cormorant Garamond" font-weight="700" font-size="40" fill="#3B2416">1987</text>
+  </svg>
+</div>
+<div class="kicker">Outdoor Lighting Collection</div>
+<h1>Light every wall,<br><em>safely.</em></h1>
+<div class="rule"></div>
+<div class="stage"><div class="glow"></div><div class="pedestal"></div><img class="hero" src="img1.jpg" alt=""></div>
+<div class="name"><div class="code">MODEL · WALL004</div><h2>3 + 3 Outdoor LED<br>Wall Light</h2></div>
+<ul class="specs">
+  <li><b>Body</b>Metal housing</li>
+  <li><b>Light</b>Warm White / RGB</li>
+  <li><b>Output</b>~110 lm/W</li>
+  <li><b>Use</b>Walls, garden, porch, terrace</li>
+  <li><b>Warranty</b>9 months</li>
+</ul>
+<div class="insets">
+  <div class="ph"><img src="img3.jpg" alt=""></div>
+  <div class="ph"><img src="img2.jpg" alt=""></div>
+  <p>Up &amp; down beams that turn<br>every home into a <span>landmark.</span></p>
+</div>
+<div class="foot"><span>+91-7851058589<span class="dot">◆</span>milancables.com</span><strong>MADE IN INDIA</strong></div>
+</body></html>

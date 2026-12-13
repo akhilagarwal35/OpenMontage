@@ -1,0 +1,29 @@
+Create a clean, premium promotional poster for MILAN POWER, an Indian electrical brand, in the visual standard of a big multinational company (Schneider Electric, Siemens, Philips, Havells).
+
+FORMAT: 4:5 portrait poster, 1080x1350 px, print-sharp, social-media ready.
+
+STYLE: Split Panel Duo
+- Look & feel: Poster split vertically or horizontally into two panels: one solid brand-purple panel with headline and specs, one light panel with the product photo(s). If the product has a variant photo, show both side by side.
+- Colour palette: brand purple #6B2391, lavender #EDE4F5, white, charcoal
+- Typography: Poppins
+- Logo version: white on purple panel
+
+PRODUCT (use these real details exactly; do not invent specifications):
+- Product name: 7 W CONCEALED LED LIGHT JIO ( PC )
+- Category: Milan Power Concealed Lights
+- Product code: CLJ00010
+- Specifications:
+  - MODEL - JIO
+  - - 6 COLOUR AVAILABLE
+  - - 2 Years Warranty
+
+PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos on white background). Use the first as the hero image; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+
+MUST INCLUDE:
+1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
+2. A "SINCE 1987" heritage badge/seal (e.g. "Trusted Since 1987" emblem).
+3. Headline: a short, powerful line about this product (theme: "Engineered in India, trusted since 1987"). Max 6 words.
+4. The product name and 3-5 key specifications from the list above, as clean readable points.
+5. Footer with contact: +91-7851058589 | milancables.com
+
+RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen.

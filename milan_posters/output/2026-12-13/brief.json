@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-13",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "phone": "+91-7851058589",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "product": {
+    "id": 234,
+    "slug": "MjM0",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjM0",
+    "title": "3 + 3 OUTDOOR LED WALL LIGHT",
+    "category": "MILAN POWER LED OUT DOOR WALL LIGHTS",
+    "code": "WALL004",
+    "details": [
+     "Brand: Milan Power",
+     "Model: 3 + 3 Outdoor LED Wall Light",
+     "Material: Metal housing",
+     "Type: Outdoor LED Wall Light (3 + 3 configuration)",
+     "Color Options: Warm White / RGB",
+     "Lumen Output: ~110 lm/W",
+     "Application: Outdoor walls, boundary, garden, porch, terrace",
+     "Country of Origin: India",
+     "Warranty: 9 months"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//9QDsNz8nPrEQHmHlcYWoA8qLX7B5UWAEnQzvP91c.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//H6PniYQ0b8qAwE2TF8bnSTDH1we6GgBSuyUpOjOd.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//yFE5RjSlIF0isujUOBHRTdoSWpBFQTF4FqOHFpxr.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//8K9wsxaz6Nu5fyvaUMgrROU0QoRPaR0UBErsiOoS.jpg"
+    ]
+   },
+   "style": {
+    "id": "copper-warm",
+    "name": "Warm Copper Luxe",
+    "look": "Warm cream background with copper/bronze metallic gradients and fine copper lines, product on a soft pedestal, elegant serif headline. Signals pure copper and long-lasting quality.",
+    "palette": "cream #FBF6EF, copper #B87333, dark brown #3B2416, brand purple #6B2391 accent",
+    "fonts": "Cormorant Garamond (headline) / Lato",
+    "logo": "purple"
+   },
+   "angle": "Trust and safety for every home",
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg",
+    "p1/img3.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "product": {
+    "id": 13,
+    "slug": "MTM%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTM%3D",
+    "title": "7 W CONCEALED LED LIGHT JIO ( PC )",
+    "category": "MILAN POWER CONCEALED LIGHTS",
+    "code": "CLJ00010",
+    "details": [
+     "MODEL - JIO",
+     "- 6 COLOUR AVAILABLE",
+     "- 2 Years Warranty"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//gyMxFch9ypIMStAXxtbu6UCQw7fGHjPxWSWFm919.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Z6mTii60sMxesZ0tTWmyu8n0IBM4wAJ4eFkhB1MW.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//5DlnW6DsJC2Cm5SEGHiuospJYnfkn316k5mj3YMG.jpg"
+    ]
+   },
+   "style": {
+    "id": "split-panel",
+    "name": "Split Panel Duo",
+    "look": "Poster split vertically or horizontally into two panels: one solid brand-purple panel with headline and specs, one light panel with the product photo(s). If the product has a variant photo, show both side by side.",
+    "palette": "brand purple #6B2391, lavender #EDE4F5, white, charcoal",
+    "fonts": "Poppins",
+    "logo": "white on purple panel"
+   },
+   "angle": "Engineered in India, trusted since 1987",
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg",
+    "p2/img3.jpg"
+   ]
+  },
+  {
+   "slot": 3,
+   "product": {
+    "id": 167,
+    "slug": "MTY3",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTY3",
+    "title": "MILAN POWER MODULAR PLATE SPARK WOODEN",
+    "category": "MODULAR PLATES",
+    "code": "SPRK012047",
+    "details": [
+     "Key Features Ideal For: Home Home Appliances | Theatres/Speaker System | Laptop | Television | Mobile",
+     "Protection Type: Built-in Surge Protection",
+     "Longer Durability",
+     "Heavy Quality"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Ix11doN3W72736Te6YFf9GIdjLeCH6q5R9QDBdpc.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Inu3XoR82jpuEJYKLHohY4V2GCq0H8SVSYrJNWhL.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//JWOE1osRfwYpntGnOaFoAEAUzG641qy08nKfZ3c1.jpg"
+    ]
+   },
+   "style": {
+    "id": "infographic",
+    "name": "Spec-Sheet Infographic",
+    "look": "Clean infographic: product photo at top, then each specification shown as an icon tile (simple line icons drawn with CSS/SVG), with a clear 'Why choose Milan Power' strip. Very informative for dealers and electricians.",
+    "palette": "white, brand purple #6B2391, teal #12A4A0, light grey #F1F1F4",
+    "fonts": "Nunito Sans",
+    "logo": "purple"
+   },
+   "angle": "Premium quality at the right price",
+   "photos": [
+    "p3/img1.jpg",
+    "p3/img2.jpg",
+    "p3/img3.jpg"
+   ]
+  }
+ ]
+}

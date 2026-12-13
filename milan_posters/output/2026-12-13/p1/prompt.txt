@@ -1,0 +1,35 @@
+Create a clean, premium promotional poster for MILAN POWER, an Indian electrical brand, in the visual standard of a big multinational company (Schneider Electric, Siemens, Philips, Havells).
+
+FORMAT: 4:5 portrait poster, 1080x1350 px, print-sharp, social-media ready.
+
+STYLE: Warm Copper Luxe
+- Look & feel: Warm cream background with copper/bronze metallic gradients and fine copper lines, product on a soft pedestal, elegant serif headline. Signals pure copper and long-lasting quality.
+- Colour palette: cream #FBF6EF, copper #B87333, dark brown #3B2416, brand purple #6B2391 accent
+- Typography: Cormorant Garamond (headline) / Lato
+- Logo version: purple
+
+PRODUCT (use these real details exactly; do not invent specifications):
+- Product name: 3 + 3 OUTDOOR LED WALL LIGHT
+- Category: Milan Power Led Out Door Wall Lights
+- Product code: WALL004
+- Specifications:
+  - Brand: Milan Power
+  - Model: 3 + 3 Outdoor LED Wall Light
+  - Material: Metal housing
+  - Type: Outdoor LED Wall Light (3 + 3 configuration)
+  - Color Options: Warm White / RGB
+  - Lumen Output: ~110 lm/W
+  - Application: Outdoor walls, boundary, garden, porch, terrace
+  - Country of Origin: India
+  - Warranty: 9 months
+
+PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos on white background). Use the first as the hero image; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+
+MUST INCLUDE:
+1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
+2. A "SINCE 1987" heritage badge/seal (e.g. "Trusted Since 1987" emblem).
+3. Headline: a short, powerful line about this product (theme: "Trust and safety for every home"). Max 6 words.
+4. The product name and 3-5 key specifications from the list above, as clean readable points.
+5. Footer with contact: +91-7851058589 | milancables.com
+
+RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen.
