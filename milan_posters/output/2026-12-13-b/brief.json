@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-13-b",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "product": {
+    "id": 94,
+    "slug": "OTQ%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/OTQ%3D",
+    "title": "GARDEN TUBING PIPES ( SILVER NON - TRANSPARANTS )",
+    "category": "MILAN POWER PVC TUBING GARDEN PIPES",
+    "code": "SILVER0002",
+    "details": [
+     "Available in variety of flexible range to suit application.",
+     "Can be used for domestic purpose like gardening and water connections.",
+     "Chemical resistant.",
+     "Available in large lengths.",
+     "Lightweight and tough.",
+     "Smooth and polished inner wall.",
+     "Clear for visualization of fluid flow."
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//gpSLLgL3BtkuUdiaBbxHHT7x2l5nrgIlwOCQxviB.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//ICh2UAaATO2UGroh8I3Aujwq9wMQdUhqQdCJCylr.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//QXycmp0E9V21HsnYQA5LrWn9kSkcCsvioBwnALQF.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Wv71hnOKNd6xALwKeort4y0nOaWlEWHpp61Yycrt.jpg"
+    ]
+   },
+   "style": {
+    "id": "blueprint",
+    "name": "Engineering Blueprint",
+    "look": "Technical-drawing feel: navy blueprint background with fine grid, white line callouts pointing to the product with spec labels, dimension-line decorations. Communicates precision and quality testing.",
+    "palette": "navy #0E2A47, blueprint blue #1D4E89, white, amber #FFB020 highlights",
+    "fonts": "IBM Plex Sans / IBM Plex Mono",
+    "logo": "white"
+   },
+   "angle": "Trust and safety for every home",
+   "reference": {
+    "id": "lib:ref08-blue-pedestal-glass-panel.jpg",
+    "url": "reference_library/ref08-blue-pedestal-glass-panel.jpg",
+    "title": "ref08-blue-pedestal-glass-panel",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref08-blue-pedestal-glass-panel.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg",
+    "p1/img3.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "product": {
+    "id": 214,
+    "slug": "MjE0",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjE0",
+    "title": "MILAN POWER MODULAR FLAT SWITCH BLACK ( 1 M )",
+    "category": "BLACK MODULAR ACCESSORIES",
+    "code": "B1/B2/B3/B4/B5",
+    "details": [
+     "Key Features",
+     "Ideal For: Home Home Appliances | Theatres/Speaker System | Laptop | Television | Mobile",
+     "Maximum Voltage: 240V AC",
+     "Protection Type: Built-in Surge Protection",
+     "Longer Durability"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//ikYEDM2N0pOou9iwIeE8kZAJkVcFwDV0RSn4gNqz.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//m5IBGXbZ7TANwX2Xnf02vpsXXohryWkg2lxlur8Y.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//13DllU0iLmLRoiEIBGnIhaqrJh3Z5gM6rpZYO2J8.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//cfGOgT2Q6nxx9uC4N97sI3oRw739MyJAkRZnL3mk.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//CtLRtMjHjK2h9DvNAtzWa2uGv4EITK8D7MxJqG8I.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//ORHn6uiycskK8QpW8ZGI1COs8pteEs6KpeGivB0f.jpg"
+    ]
+   },
+   "style": {
+    "id": "diagonal-energy",
+    "name": "Bold Diagonal Energy",
+    "look": "Dynamic diagonal split: purple slab cutting across a white canvas, product breaking out of the frame, motion-streak lines suggesting electricity and power. Energetic but still corporate.",
+    "palette": "brand purple #6B2391, electric yellow #FFD400, white, charcoal",
+    "fonts": "Barlow Condensed (headline) / Barlow",
+    "logo": "white on the purple area or purple on white"
+   },
+   "angle": "Power your projects with confidence",
+   "reference": {
+    "id": "lib:ref13-orange-diagonal-big-offer.jpg",
+    "url": "reference_library/ref13-orange-diagonal-big-offer.jpg",
+    "title": "ref13-orange-diagonal-big-offer",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref13-orange-diagonal-big-offer.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg",
+    "p2/img3.jpg"
+   ]
+  },
+  {
+   "slot": 3,
+   "product": {
+    "id": 74,
+    "slug": "NzQ%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/NzQ%3D",
+    "title": "3X4 SINGLE DOOR FIBER M.C.B. BOX",
+    "category": "MILAN POWER M.C.B. FIBER BOX",
+    "code": "MFB00012",
+    "details": [
+     "BRAND - MILAN POWER",
+     "MATERIAL - PLASTIC",
+     "COLOR - WHITE"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//6ofnCrJiagmFsyGV5uBEle1muPyHXAtuYjlRQWKG.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//ejjxMmcgHkRQSwPo7YH9LUsETNN4qV6scFYNXKxh.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//gArQHTWoOW2PmbLRVtoIATGekPCoONVY3KLffacQ.jpg"
+    ]
+   },
+   "style": {
+    "id": "royal-purple",
+    "name": "Royal Purple Premium",
+    "look": "Deep purple gradient background (#2A0A3D to #6B2391) with a soft radial spotlight behind the product, gold accent lines, premium feel like a luxury electronics launch.",
+    "palette": "deep purple #2A0A3D, brand purple #6B2391, gold #E3B341, white",
+    "fonts": "Montserrat / Playfair Display for one accent word",
+    "logo": "white"
+   },
+   "angle": "Premium quality at the right price",
+   "reference": {
+    "id": "lib:ref09-red-pedestal-podium.jpg",
+    "url": "reference_library/ref09-red-pedestal-podium.jpg",
+    "title": "ref09-red-pedestal-podium",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref09-red-pedestal-podium.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref3.jpg"
+   },
+   "photos": [
+    "p3/img1.jpg",
+    "p3/img2.jpg",
+    "p3/img3.jpg"
+   ]
+  }
+ ]
+}

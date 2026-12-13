@@ -11,15 +11,10 @@ This picks 3 random products from 3 different categories. A product isn't repeat
 - `output/<date>/prompts.md`: the 3 poster prompts (also `pN/prompt.txt`)
 - `output/<date>/brief.json`: product data, style and headline angle per poster
 - `output/<date>/pN/img1.jpg …`: the real catalog photos
-- `output/<date>/refs/ref1.jpg … ref3.jpg` + `refs.json`: **3 design-reference posters**, taken first from the owner's `reference_library/` (images saved from Pinterest, never reused until all are used), else from Pinterest search (usually blocked) used as design references. Poster N follows refN.
+- `output/<date>/refs/ref1.jpg … ref3.jpg` + `refs.json`: **3 design-reference posters picked at random by `daily.py` from the owner's 15 posters in `reference_library/`** (each used once before any repeats). Poster N follows refN. **Never fetch references from Pinterest or anywhere else** (owner's rule).
 
-## 1a. Choose today's 3 design references (Pinterest)
-If `output/<date>/refs/refs.json` does not exist yet, `daily.py` has opened public Pinterest idea pages in a browser and saved ~30 trending posters as candidates. **Look at `output/<date>/refs/candidates_sheet.jpg`** (numbered) and at the 3 products, then pick one reference per product. Choose clean, professional product ads whose layout suits that product (shape, colour, indoor/outdoor), and 3 clearly different layouts. Skip art prints, collages, low-quality images and posters that are mostly text or price. Then:
-```bash
-python3 references.py output/<date> --pick A B C   # A for p1, B for p2, C for p3
-python3 daily.py --reprompt                          # rewrites the prompts with the references
-```
-If Pinterest could not be opened, continue with the style library and mention it in the final message.
+## 1a. References
+Nothing to choose: `daily.py` already copied 3 random library posters to `refs/`. Just open them before designing.
 
 ## 1b. Upscale photos (AI, free, on this machine)
 ```bash
@@ -34,8 +29,8 @@ For each `pN`, read `pN/prompt.txt` and **look at every `pN/img*.jpg`** before d
 - Canvas is exactly **1080×1350**. Set `html,body{width:1080px;height:1350px;overflow:hidden}` and use absolute positioning or a fixed grid. Nothing may overflow.
 - Logo: `../../../assets/logo_purple.png` on light backgrounds, `../../../assets/logo_white.png` on dark or purple ones. Never stretch it.
 - **Badge:** always the owner's official badge `../../../assets/badge_1987.png` ("since 1987 / सालों का अटूट विश्वास"). Use it as-is (width 150–200 px). Never draw your own 1987 seal.
-- **Design reference (owner's rule):** before designing poster N, LOOK at `refs/refN.jpg`. Recreate its layout, composition, background treatment, graphic effects, typography mood and energy for the Milan Power product. Never copy its brand, logo, text, people or photos: only the design idea. Brand colours (purple) can replace the reference colours when that looks better. If there are no refs today, use the style from `styles.json`.
-- **Aarohi is optional** (owner's rule): use her like a model in a brand ad **only when the reference poster has a person or model**, or when a model clearly suits that layout; otherwise make the poster without her. When used: full-body standing cut-out `../../../assets/aarohi_model_full.png` or head-and-shoulders `../../../assets/aarohi_model_half.png`, about 25–40% of poster height, at the side, soft floor shadow, small speech-bubble opinion quote + "— AAROHI, MILAN POWER". Never covering the product or bigger than it; face and feet never cut off.
+- **Design reference (owner's rule):** before designing poster N, LOOK at `refs/refN.jpg`. Recreate its layout, composition, background treatment, graphic effects, typography mood and energy for the Milan Power product. Never copy its brand, logo, text, people or photos: only the design idea. **Take the colour combination from the reference** (background, accent, text colours); only the Milan Power logo and the official badge keep their own colours. Product photos and details come ONLY from the catalog. If there are no refs today, use the style from `styles.json`.
+- **Aarohi is optional** (owner's rule): use her like a model in a brand ad **only when the reference poster has a person or model**; otherwise make the poster without her. When used: full-body standing cut-out `../../../assets/aarohi_model_full.png` or head-and-shoulders `../../../assets/aarohi_model_half.png`, about 25–40% of poster height, at the side, soft floor shadow, small speech-bubble opinion quote + "— AAROHI, MILAN POWER". Never covering the product or bigger than it; face and feet never cut off.
 - **NO phone or mobile number anywhere.** Footer: `milancables.com` only.
 - Must include the product name and 3–5 real specs.
 - **Product = hero, strongly highlighted** (owner's rule): the biggest, brightest thing on the poster, at least ~45% of the poster width. Use the `_cut.png` on a bright halo/spotlight (radial gradient), plus light rays (`repeating-conic-gradient` with a radial mask) or a pedestal, a soft floor shadow, and `filter: drop-shadow(0 30px 28px rgba(0,0,0,.35)) drop-shadow(0 0 30px <light glow>)`. Make sure the product is never cut off by a container edge (check its full size: cut-outs are cropped tight). If a `_cut.png` is bad (white product on white, lifestyle photo, half-transparent), use the `_hd.jpg` inside a white card with the same glow.

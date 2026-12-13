@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-13-b
+
+| <a href="output/2026-12-13-b/p1/poster.jpg"><img src="output/2026-12-13-b/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-13-b/p2/poster.jpg"><img src="output/2026-12-13-b/p2/poster.jpg" width="260"></a> | <a href="output/2026-12-13-b/p3/poster.jpg"><img src="output/2026-12-13-b/p3/poster.jpg" width="260"></a> |
+|---|---|---|
+| **Garden Tubing Pipes ( Silver Non - Transparants )**<br>Engineering Blueprint | **Milan Power Modular Flat Switch Black ( 1 M )**<br>Bold Diagonal Energy | **3X4 Single Door Fiber M.C.B. Box**<br>Royal Purple Premium |
+
+[Prompts for this day](output/2026-12-13-b/prompts.md)
+
+
 ## 2026-12-13
 
 | <a href="output/2026-12-13/p1/poster.jpg"><img src="output/2026-12-13/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-13/p2/poster.jpg"><img src="output/2026-12-13/p2/poster.jpg" width="260"></a> | <a href="output/2026-12-13/p3/poster.jpg"><img src="output/2026-12-13/p3/poster.jpg" width="260"></a> |

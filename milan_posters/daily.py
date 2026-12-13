@@ -89,10 +89,11 @@ def pick(products, history, rng):
 def prompt_for(p, style, angle, n_imgs, ref=None):
     ref_block = ""
     if ref:
-        ref_block = f"""DESIGN REFERENCE (today's trending Pinterest poster): {ref['file']}  ({ref['url']})
-- Study it closely and recreate its LAYOUT, composition, visual effects, typography mood and energy for this Milan Power product: same kind of hero placement, background treatment, text blocks and graphic devices.
-- Do NOT copy its brand, logo, text, people or photos; only the design idea. Use Milan Power content only.
-- Use Aarohi (model) ONLY if the reference uses a person/model or clearly benefits from one; otherwise make the poster without a model.
+        ref_block = f"""DESIGN REFERENCE (owner-chosen poster from reference_library): {ref['file']}
+- Study it closely and recreate its LAYOUT, COLOUR COMBINATION, background treatment, lighting, graphic devices, typography style and mood for this Milan Power product, as close as possible.
+- Take the colours from the reference (not the usual brand purple), except the Milan Power logo and the official badge, which stay as they are.
+- Do NOT copy its brand, logo, text, people or photos; product photos and details come ONLY from the Milan Power catalog.
+- Use Aarohi (model) ONLY if the reference uses a person/model; otherwise make the poster without a model.
 
 """
     specs = "\n".join(f"  - {d}" for d in p["details"]) or "  - (no extra specifications listed)"
@@ -101,7 +102,7 @@ def prompt_for(p, style, angle, n_imgs, ref=None):
 
 FORMAT: {FORMATS[0]}, print-sharp, social-media ready.
 
-{ref_block}STYLE (brand palette and fallback): {style['name']}
+{ref_block}STYLE (only if there is no reference): {style['name']}
 - Look & feel: {style['look']}
 - Colour palette: {style['palette']}
 - Typography: {style['fonts']}
@@ -165,7 +166,7 @@ def main():
         import references
         refs = references.main(day, 3)
     except Exception as e:
-        print("WARNING: no Pinterest references today, using style library only:", e)
+        print("WARNING: no references today, using style library only:", e)
     brief, md = [], [f"# Milan Power — daily poster prompts — {a.date}\n"]
     for i, (p, s, ang) in enumerate(zip(chosen, styles, angles), 1):
         pdir = day / f"p{i}"
@@ -178,7 +179,7 @@ def main():
         (pdir / "prompt.txt").write_text(prompt)
         brief.append({"slot": i, "product": p, "style": s, "angle": ang, "reference": ref,
                       "photos": [f"p{i}/img{k}.jpg" for k in range(1, len(imgs) + 1)]})
-        refline = f" · Reference: [{ref['title'] or 'Pinterest pin'}]({ref['url']})" if ref else ""
+        refline = f" · Reference: [{ref["title"]}]({ref['url']})" if ref else ""
         md.append(f"## Poster {i}: {p['title']}\nStyle: **{s['name']}**{refline} · Catalog: {p['url']}\n\n```\n{prompt}\n```\n")
     (day / "brief.json").write_text(json.dumps({"date": a.date, "brand": BRAND, "posters": brief}, ensure_ascii=False, indent=1))
     (day / "prompts.md").write_text("\n".join(md))
