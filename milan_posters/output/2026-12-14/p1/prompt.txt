@@ -1,0 +1,42 @@
+Create a clean, premium promotional poster for MILAN POWER, an Indian electrical brand, in the visual standard of a big multinational company (Schneider Electric, Siemens, Philips, Havells).
+
+FORMAT: 4:5 portrait poster, 1080x1350 px, print-sharp, social-media ready.
+
+DESIGN REFERENCE (owner-chosen poster from reference_library): refs/ref1.jpg
+- Study it closely and recreate its LAYOUT, COLOUR COMBINATION, background treatment, lighting, graphic devices, typography style and mood for this Milan Power product, as close as possible.
+- Take the colours from the reference (not the usual brand purple), except the Milan Power logo and the official badge, which stay as they are.
+- Do NOT copy its brand, logo, text, people or photos; product photos and details come ONLY from the Milan Power catalog.
+- Use Aarohi (model) ONLY if the reference uses a person/model; otherwise make the poster without a model.
+
+STYLE (only if there is no reference): Warm Copper Luxe
+- Look & feel: Warm cream background with copper/bronze metallic gradients and fine copper lines, product on a soft pedestal, elegant serif headline. Signals pure copper and long-lasting quality.
+- Colour palette: cream #FBF6EF, copper #B87333, dark brown #3B2416, brand purple #6B2391 accent
+- Typography: Cormorant Garamond (headline) / Lato
+- Logo version: purple
+
+PRODUCT (use these real details exactly; do not invent specifications):
+- Product name: MILAN POWER SMALL CAN CONTROL PANEL CAPACITOR
+- Category: Small Can Control Panel Capacitor
+- Product code: CAP1113
+- Specifications:
+  - Capacitor Tolerance - +/- 5% Rated
+  - voltage - 440 Vac
+  - frequency - 50 Hz
+  - Temperature - 85 o C
+  - Dielectric - MPP - SH
+  - Material - Palstic Dry Cane
+  - Low internal power losses conserve energy
+  - Non PCB Encapsulation
+  - Made with special technology metalized film that extends the life of the capacitors
+
+PRODUCT PHOTOS: img1.jpg (real catalog photos, AI-upscaled 2x as imgN_hd.jpg; background-free cut-outs as imgN_cut.png). The product is the HERO and must be strongly highlighted: big (at least ~45% of the poster width), placed on a bright halo/spotlight with light rays or a pedestal, a soft floor shadow and a glow drop-shadow around the cut-out, so the eye goes to the product first. Use the first clean shot as hero; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+
+MUST INCLUDE:
+1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
+2. The official "since 1987 / सालों का अटूट विश्वास" badge (assets/badge_1987.png), used as-is, never redrawn.
+3. AAROHI, the Milan Power brand ambassador, is OPTIONAL: use her like a model in a brand ad (assets/aarohi_model_full.png full-body standing, or assets/aarohi_model_half.png head-and-shoulders) only when the design reference uses a model or it clearly suits the poster; otherwise no model. When used: about 25-40% of the poster height, at the side, never covering the product and never bigger than it, with a small speech-bubble quote.
+4. Headline: a short, powerful line about this product (theme: "Premium quality at the right price"). Max 6 words.
+5. The product name and 3-5 key specifications from the list above, as clean readable points.
+6. Footer with website only: milancables.com. NO phone or mobile number anywhere.
+
+RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen.

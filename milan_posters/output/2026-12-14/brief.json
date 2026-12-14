@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-14",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "product": {
+    "id": 92,
+    "slug": "OTI%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/OTI%3D",
+    "title": "MILAN POWER SMALL CAN CONTROL PANEL CAPACITOR",
+    "category": "Small CAN Control Panel Capacitor",
+    "code": "CAP1113",
+    "details": [
+     "Capacitor Tolerance - +/- 5% Rated",
+     "voltage - 440 Vac",
+     "frequency - 50 Hz",
+     "Temperature - 85 o C",
+     "Dielectric - MPP - SH",
+     "Material - Palstic Dry Cane",
+     "Low internal power losses conserve energy",
+     "Non PCB Encapsulation",
+     "Made with special technology metalized film that extends the life of the capacitors"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//KRhMCLUKIe2TQh18f2FAoY1ktu2eEzqxlZdB6FXS.jpg"
+    ]
+   },
+   "style": {
+    "id": "copper-warm",
+    "name": "Warm Copper Luxe",
+    "look": "Warm cream background with copper/bronze metallic gradients and fine copper lines, product on a soft pedestal, elegant serif headline. Signals pure copper and long-lasting quality.",
+    "palette": "cream #FBF6EF, copper #B87333, dark brown #3B2416, brand purple #6B2391 accent",
+    "fonts": "Cormorant Garamond (headline) / Lato",
+    "logo": "purple"
+   },
+   "angle": "Premium quality at the right price",
+   "reference": {
+    "id": "lib:ref14-orange-slices-flatlay.jpg",
+    "url": "reference_library/ref14-orange-slices-flatlay.jpg",
+    "title": "ref14-orange-slices-flatlay",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref14-orange-slices-flatlay.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "product": {
+    "id": 104,
+    "slug": "MTA0",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTA0",
+    "title": "CROWN 2 CORE ALUMINIUM CABLES",
+    "category": "ALUMINIUM CABLES",
+    "code": "CAF0058",
+    "details": [
+     "SIZE - 2 CORE",
+     "NOMINAL AREA - 1.5 MM, 2.5 MM, 4.0 MM, 6.0 MM, 10.0 MM, 12.0 MM",
+     "COLOR - BLACK",
+     "INTERNAL STRUCTURE - PVC sheath + PVC insulation layer Conductor -bright Annealted 99.97% pure bar Aluminum"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//BLm7INkNqADGC4qzjUejbxMbrV8TVS3cyBkNGW7n.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Ifm3MRgG5ia5Fdow0MhnpBC27djrmJe35WK2j5n4.jpg"
+    ]
+   },
+   "style": {
+    "id": "dark-tech",
+    "name": "Dark Tech Spotlight",
+    "look": "Near-black background, product lit like a hero shot with a neon purple/cyan edge glow, subtle grid lines, futuristic technical feel like a Philips / Havells smart-product ad.",
+    "palette": "black #0B0B12, purple #8E3BD1, cyan #29D3E0, white",
+    "fonts": "Space Grotesk / Inter",
+    "logo": "white"
+   },
+   "angle": "Dealer favourite: quality that sells itself",
+   "reference": {
+    "id": "lib:ref10-lime-circle-icon-list.jpg",
+    "url": "reference_library/ref10-lime-circle-icon-list.jpg",
+    "title": "ref10-lime-circle-icon-list",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref10-lime-circle-icon-list.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg"
+   ]
+  },
+  {
+   "slot": 3,
+   "product": {
+    "id": 233,
+    "slug": "MjMz",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjMz",
+    "title": "2 + 2 OUTDOOR LED WALL LIGHT",
+    "category": "MILAN POWER LED OUT DOOR WALL LIGHTS",
+    "code": "WALL003",
+    "details": [
+     "Brand: Milan Power",
+     "Model: 2 + 2 Outdoor LED Wall Light",
+     "Material: Metal housing",
+     "Type: Outdoor LED Wall Light (2 + 2 configuration)",
+     "Color Options: Warm White / RGB",
+     "Lumen Output: ~110 lm/W",
+     "Application: Outdoor walls, boundary, garden, porch, terrace",
+     "Country of Origin: India",
+     "Warranty: 9 months"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//nWrhHiNXzFE8kCUCbAeZiTBw81RaYFw7qM0VV2p3.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//2H0SWu6LsyNanRkBcd86Yn1m4Lhltghxwd74p7gM.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//zbpnVSDedzIZvjdeoFhVN9fV4TLlLTb1wutt0jUb.jpg"
+    ]
+   },
+   "style": {
+    "id": "infographic",
+    "name": "Spec-Sheet Infographic",
+    "look": "Clean infographic: product photo at top, then each specification shown as an icon tile (simple line icons drawn with CSS/SVG), with a clear 'Why choose Milan Power' strip. Very informative for dealers and electricians.",
+    "palette": "white, brand purple #6B2391, teal #12A4A0, light grey #F1F1F4",
+    "fonts": "Nunito Sans",
+    "logo": "purple"
+   },
+   "angle": "Built for professional electricians and contractors",
+   "reference": {
+    "id": "lib:ref11-yellow-spec-cards.jpg",
+    "url": "reference_library/ref11-yellow-spec-cards.jpg",
+    "title": "ref11-yellow-spec-cards",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref11-yellow-spec-cards.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref3.jpg"
+   },
+   "photos": [
+    "p3/img1.jpg",
+    "p3/img2.jpg",
+    "p3/img3.jpg"
+   ]
+  }
+ ]
+}

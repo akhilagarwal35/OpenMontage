@@ -1,0 +1,42 @@
+Create a clean, premium promotional poster for MILAN POWER, an Indian electrical brand, in the visual standard of a big multinational company (Schneider Electric, Siemens, Philips, Havells).
+
+FORMAT: 4:5 portrait poster, 1080x1350 px, print-sharp, social-media ready.
+
+DESIGN REFERENCE (owner-chosen poster from reference_library): refs/ref3.jpg
+- Study it closely and recreate its LAYOUT, COLOUR COMBINATION, background treatment, lighting, graphic devices, typography style and mood for this Milan Power product, as close as possible.
+- Take the colours from the reference (not the usual brand purple), except the Milan Power logo and the official badge, which stay as they are.
+- Do NOT copy its brand, logo, text, people or photos; product photos and details come ONLY from the Milan Power catalog.
+- Use Aarohi (model) ONLY if the reference uses a person/model; otherwise make the poster without a model.
+
+STYLE (only if there is no reference): Spec-Sheet Infographic
+- Look & feel: Clean infographic: product photo at top, then each specification shown as an icon tile (simple line icons drawn with CSS/SVG), with a clear 'Why choose Milan Power' strip. Very informative for dealers and electricians.
+- Colour palette: white, brand purple #6B2391, teal #12A4A0, light grey #F1F1F4
+- Typography: Nunito Sans
+- Logo version: purple
+
+PRODUCT (use these real details exactly; do not invent specifications):
+- Product name: 2 + 2 OUTDOOR LED WALL LIGHT
+- Category: Milan Power Led Out Door Wall Lights
+- Product code: WALL003
+- Specifications:
+  - Brand: Milan Power
+  - Model: 2 + 2 Outdoor LED Wall Light
+  - Material: Metal housing
+  - Type: Outdoor LED Wall Light (2 + 2 configuration)
+  - Color Options: Warm White / RGB
+  - Lumen Output: ~110 lm/W
+  - Application: Outdoor walls, boundary, garden, porch, terrace
+  - Country of Origin: India
+  - Warranty: 9 months
+
+PRODUCT PHOTOS: img1.jpg, img2.jpg, img3.jpg (real catalog photos, AI-upscaled 2x as imgN_hd.jpg; background-free cut-outs as imgN_cut.png). The product is the HERO and must be strongly highlighted: big (at least ~45% of the poster width), placed on a bright halo/spotlight with light rays or a pedestal, a soft floor shadow and a glow drop-shadow around the cut-out, so the eye goes to the product first. Use the first clean shot as hero; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+
+MUST INCLUDE:
+1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
+2. The official "since 1987 / सालों का अटूट विश्वास" badge (assets/badge_1987.png), used as-is, never redrawn.
+3. AAROHI, the Milan Power brand ambassador, is OPTIONAL: use her like a model in a brand ad (assets/aarohi_model_full.png full-body standing, or assets/aarohi_model_half.png head-and-shoulders) only when the design reference uses a model or it clearly suits the poster; otherwise no model. When used: about 25-40% of the poster height, at the side, never covering the product and never bigger than it, with a small speech-bubble quote.
+4. Headline: a short, powerful line about this product (theme: "Built for professional electricians and contractors"). Max 6 words.
+5. The product name and 3-5 key specifications from the list above, as clean readable points.
+6. Footer with website only: milancables.com. NO phone or mobile number anywhere.
+
+RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen.

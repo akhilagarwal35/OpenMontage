@@ -1,0 +1,37 @@
+Create a clean, premium promotional poster for MILAN POWER, an Indian electrical brand, in the visual standard of a big multinational company (Schneider Electric, Siemens, Philips, Havells).
+
+FORMAT: 4:5 portrait poster, 1080x1350 px, print-sharp, social-media ready.
+
+DESIGN REFERENCE (owner-chosen poster from reference_library): refs/ref2.jpg
+- Study it closely and recreate its LAYOUT, COLOUR COMBINATION, background treatment, lighting, graphic devices, typography style and mood for this Milan Power product, as close as possible.
+- Take the colours from the reference (not the usual brand purple), except the Milan Power logo and the official badge, which stay as they are.
+- Do NOT copy its brand, logo, text, people or photos; product photos and details come ONLY from the Milan Power catalog.
+- Use Aarohi (model) ONLY if the reference uses a person/model; otherwise make the poster without a model.
+
+STYLE (only if there is no reference): Dark Tech Spotlight
+- Look & feel: Near-black background, product lit like a hero shot with a neon purple/cyan edge glow, subtle grid lines, futuristic technical feel like a Philips / Havells smart-product ad.
+- Colour palette: black #0B0B12, purple #8E3BD1, cyan #29D3E0, white
+- Typography: Space Grotesk / Inter
+- Logo version: white
+
+PRODUCT (use these real details exactly; do not invent specifications):
+- Product name: CROWN 2 CORE ALUMINIUM CABLES
+- Category: Aluminium Cables
+- Product code: CAF0058
+- Specifications:
+  - SIZE - 2 CORE
+  - NOMINAL AREA - 1.5 MM, 2.5 MM, 4.0 MM, 6.0 MM, 10.0 MM, 12.0 MM
+  - COLOR - BLACK
+  - INTERNAL STRUCTURE - PVC sheath + PVC insulation layer Conductor -bright Annealted 99.97% pure bar Aluminum
+
+PRODUCT PHOTOS: img1.jpg, img2.jpg (real catalog photos, AI-upscaled 2x as imgN_hd.jpg; background-free cut-outs as imgN_cut.png). The product is the HERO and must be strongly highlighted: big (at least ~45% of the poster width), placed on a bright halo/spotlight with light rays or a pedestal, a soft floor shadow and a glow drop-shadow around the cut-out, so the eye goes to the product first. Use the first clean shot as hero; use the variation photo(s) as a smaller secondary view if they add value. Do not redraw or alter the product.
+
+MUST INCLUDE:
+1. The official MILAN POWER logo (with "Commitment For Safety"), clearly visible, top area.
+2. The official "since 1987 / सालों का अटूट विश्वास" badge (assets/badge_1987.png), used as-is, never redrawn.
+3. AAROHI, the Milan Power brand ambassador, is OPTIONAL: use her like a model in a brand ad (assets/aarohi_model_full.png full-body standing, or assets/aarohi_model_half.png head-and-shoulders) only when the design reference uses a model or it clearly suits the poster; otherwise no model. When used: about 25-40% of the poster height, at the side, never covering the product and never bigger than it, with a small speech-bubble quote.
+4. Headline: a short, powerful line about this product (theme: "Dealer favourite: quality that sells itself"). Max 6 words.
+5. The product name and 3-5 key specifications from the list above, as clean readable points.
+6. Footer with website only: milancables.com. NO phone or mobile number anywhere.
+
+RULES: Lots of white space, strong visual hierarchy, max 2 font families, perfect alignment, no clutter, no spelling mistakes, no fake certifications or prices, every text element readable on a phone screen.

@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-14
+
+| <a href="output/2026-12-14/p1/poster.jpg"><img src="output/2026-12-14/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-14/p2/poster.jpg"><img src="output/2026-12-14/p2/poster.jpg" width="260"></a> | <a href="output/2026-12-14/p3/poster.jpg"><img src="output/2026-12-14/p3/poster.jpg" width="260"></a> |
+|---|---|---|
+| **Milan Power Small Can Control Panel Capacitor**<br>Warm Copper Luxe | **Crown 2 Core Aluminium Cables**<br>Dark Tech Spotlight | **2 + 2 Outdoor Led Wall Light**<br>Spec-Sheet Infographic |
+
+[Prompts for this day](output/2026-12-14/prompts.md)
+
+
 ## 2026-12-13-b
 
 | <a href="output/2026-12-13-b/p1/poster.jpg"><img src="output/2026-12-13-b/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-13-b/p2/poster.jpg"><img src="output/2026-12-13-b/p2/poster.jpg" width="260"></a> | <a href="output/2026-12-13-b/p3/poster.jpg"><img src="output/2026-12-13-b/p3/poster.jpg" width="260"></a> |
