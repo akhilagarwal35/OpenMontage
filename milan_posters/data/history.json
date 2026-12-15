@@ -50,5 +50,16 @@
    "swiss-grid",
    "split-panel"
   ]
+ },
+ {
+  "date": "2026-12-15-b",
+  "products": [
+   62,
+   109
+  ],
+  "styles": [
+   "blueprint",
+   "infographic"
+  ]
  }
 ]

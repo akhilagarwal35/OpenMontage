@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-15-b",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "product": {
+    "id": 62,
+    "slug": "NjI%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/NjI%3D",
+    "title": "50 W FLOOD LIGHT ( SLIM )",
+    "category": "MILAN POWER LED FLOOD LIGHTS",
+    "code": "SFL00054",
+    "details": [
+     "18 Months Warranty, Waterproof, CRI : >80%, Premium quality, LED : 100-120lm/w, CCT - 6000-6500K (Cool White)",
+     "Low Energy Consumption",
+     "IP65 Protection",
+     "Higher Lumen Efficacy",
+     "Better Heat Dissipation Mechanism",
+     "Protection From Sudden Voltage Surge",
+     "Latest lens model",
+     "Attractive model",
+     "105 lumens per watt"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//vINT8ZPKYDv2mx0E7myqI2XekEiFG0KLh4XOCkaO.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//ShRkipMNWHZp8KAmRjoS0gkHBNNZ8pWt99f9ZLju.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//x4mvg85wb74x1q9Z4vd7dA20rANkXW8YugPAQljJ.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//1xYzQPFTu22Mf4zZoMn57vxWzrs9f2sOwlVxG5QF.jpg"
+    ]
+   },
+   "style": {
+    "id": "blueprint",
+    "name": "Engineering Blueprint",
+    "look": "Technical-drawing feel: navy blueprint background with fine grid, white line callouts pointing to the product with spec labels, dimension-line decorations. Communicates precision and quality testing.",
+    "palette": "navy #0E2A47, blueprint blue #1D4E89, white, amber #FFB020 highlights",
+    "fonts": "IBM Plex Sans / IBM Plex Mono",
+    "logo": "white"
+   },
+   "angle": "Trust and safety for every home",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg",
+    "p1/img3.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "product": {
+    "id": 109,
+    "slug": "MTA5",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTA5",
+    "title": "MILAN POWER COPPER FLEXIBLE WIRE",
+    "category": "FLEXIBLE WIRE",
+    "code": "FLEX0098",
+    "details": [
+     "Pure Copper Heavy gauge",
+     "DOP base Vergin PVC",
+     "Attractive poly packing"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//24N5VsXDHst6rDV0gX57J3pUtlGc3oVDT0Qd6GR0.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//DxR4lfKRkYmpf2d3Z1NSk080oPQfEx7pNi6IifIM.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//BYpa9EIxMlSc0WGAroHC5eIrpouGpJGR0yF8trEM.jpg"
+    ]
+   },
+   "style": {
+    "id": "infographic",
+    "name": "Spec-Sheet Infographic",
+    "look": "Clean infographic: product photo at top, then each specification shown as an icon tile (simple line icons drawn with CSS/SVG), with a clear 'Why choose Milan Power' strip. Very informative for dealers and electricians.",
+    "palette": "white, brand purple #6B2391, teal #12A4A0, light grey #F1F1F4",
+    "fonts": "Nunito Sans",
+    "logo": "purple"
+   },
+   "angle": "Engineered in India, trusted since 1987",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg",
+    "p2/img3.jpg"
+   ]
+  }
+ ]
+}

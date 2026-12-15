@@ -13,8 +13,13 @@ This picks 3 random products from 3 different categories. A product isn't repeat
 - `output/<date>/pN/img1.jpg …`: the real catalog photos
 - `output/<date>/refs/ref1.jpg … ref3.jpg` + `refs.json`: **3 design-reference posters picked at random by `daily.py` from the owner's 15 posters in `reference_library/`** (each used once before any repeats). Poster N follows refN. **Never fetch references from Pinterest or anywhere else** (owner's rule).
 
-## 1a. References
-Nothing to choose: `daily.py` already copied 3 random library posters to `refs/`. Just open them before designing.
+## 1a. References (OWNER'S RULE, 15 Dec 2026)
+- **Only 2 posters a day**, 2 different products (`daily.py` does this).
+- **Every poster follows ONE fixed layout: `reference_master.jpg`** (the owner's Nova Watch poster). Use `master_template.py` (`page(...)`) to build each `poster.html`, then tune the product position after looking at the render.
+- **Colours: Milan Power brand colours** (deep purple top fading to white, bright purple highlight word), NOT the reference colours.
+- **Milan Power logo TOP-LEFT, since-1987 badge TOP-RIGHT.**
+- The 15 posters in `reference_library/` are no longer used while `reference_master.jpg` exists.
+- Don't put a warranty on posters unless the owner asks.
 
 ## 1b. Upscale photos (AI, free, on this machine)
 ```bash

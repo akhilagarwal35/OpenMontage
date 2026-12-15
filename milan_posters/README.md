@@ -2,10 +2,10 @@
 
 Every day this system:
 1. Reads the Milan Power digital catalog (https://milanweb.softwaredukaan.in/, 262 products).
-2. Picks **3 random design-reference posters** from the owner's 15 in `reference_library/` (`references.py`), and **3 random products** from different categories. No product repeats until the whole catalog has been used.
+2. Uses the owner's fixed layout `reference_master.jpg` for every poster (`references.py`, `master_template.py`), and **2 random products** from different categories. No product repeats until the whole catalog has been used.
 3. Writes **3 separate poster prompts**, each in a different style from a library of 12 (Corporate White, Royal Purple, Dark Tech, Swiss Grid, Blueprint, Diagonal Energy, Copper Luxe, Editorial, Split Panel, Glass Gradient, Infographic, Monochrome).
 4. Product photos are AI-upscaled (Real-ESRGAN) and cut out (`enhance.py`).
-5. Claude designs and renders **3 promotional posters**: logo, the official since-1987 badge, Aarohi (brand ambassador) as a model where the reference suits one, strongly highlighted product photos, real catalog specs and the website (no phone number).
+5. Claude designs and renders **2 promotional posters**: logo, the official since-1987 badge, Aarohi (brand ambassador) as a model where the reference suits one, strongly highlighted product photos, real catalog specs and the website (no phone number).
 6. Saves them to `output/<date>/` and updates **[GALLERY.md](GALLERY.md)**.
 
 | File | Purpose |

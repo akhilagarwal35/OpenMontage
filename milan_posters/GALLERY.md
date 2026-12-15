@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-15-b
+
+| <a href="output/2026-12-15-b/p1/poster.jpg"><img src="output/2026-12-15-b/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-15-b/p2/poster.jpg"><img src="output/2026-12-15-b/p2/poster.jpg" width="260"></a> |
+|---|---|
+| **50 W Flood Light ( Slim )**<br>Engineering Blueprint | **Milan Power Copper Flexible Wire**<br>Spec-Sheet Infographic |
+
+[Prompts for this day](output/2026-12-15-b/prompts.md)
+
+
 ## 2026-12-15
 
 | <a href="output/2026-12-15/p1/poster.jpg"><img src="output/2026-12-15/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-15/p2/poster.jpg"><img src="output/2026-12-15/p2/poster.jpg" width="260"></a> | <a href="output/2026-12-15/p3/poster.jpg"><img src="output/2026-12-15/p3/poster.jpg" width="260"></a> |

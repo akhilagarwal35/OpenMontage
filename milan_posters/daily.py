@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pick 3 random catalog products + 3 different poster styles and write poster prompts.
+"""Pick N (=2) random catalog products + poster styles and write poster prompts.
 
 Usage: python3 daily.py [--date YYYY-MM-DD] [--seed N]
 Creates output/<date>/ with prompts.md, brief.json and product photos (pN/img*.jpg).
@@ -63,26 +63,29 @@ def shrink(path: Path, max_side: int = 1400) -> None:
     im.save(path, "JPEG", quality=90)
 
 
+N = 2  # owner's rule: 2 posters a day, different products
+
+
 def pick(products, history, rng):
     used = {pid for day in history for pid in day["products"]}
     pool = [p for p in products if p["id"] not in used]
-    if len(pool) < 3:  # whole catalog done -> start a new round
+    if len(pool) < N:  # whole catalog done -> start a new round
         pool = products[:]
     rng.shuffle(pool)
     chosen, cats = [], set()
-    for p in pool:  # 3 different categories when possible
+    for p in pool:  # different categories when possible
         if p["category"] not in cats:
             chosen.append(p); cats.add(p["category"])
-        if len(chosen) == 3:
+        if len(chosen) == N:
             break
     for p in pool:
-        if len(chosen) == 3:
+        if len(chosen) == N:
             break
         if p not in chosen:
             chosen.append(p)
     recent = set(history[-1]["styles"]) if history else set()
     style_pool = [s for s in STYLES if s["id"] not in recent] or STYLES[:]
-    styles = rng.sample(style_pool, 3)
+    styles = rng.sample(style_pool, N)
     return chosen, styles
 
 
@@ -90,8 +93,9 @@ def prompt_for(p, style, angle, n_imgs, ref=None):
     ref_block = ""
     if ref:
         ref_block = f"""DESIGN REFERENCE (owner-chosen poster from reference_library): {ref['file']}
-- Study it closely and recreate its LAYOUT, COLOUR COMBINATION, background treatment, lighting, graphic devices, typography style and mood for this Milan Power product, as close as possible.
-- Take the colours from the reference (not the usual brand purple), except the Milan Power logo and the official badge, which stay as they are.
+- Study it closely and recreate its LAYOUT as close as possible: big 2-line headline at the top (one word highlighted), a short tagline under it, the product large in the centre on a soft light floor with light diagonal panels, a row of 4-5 feature icons with labels and thin dividers, an AVAILABLE NOW / ENQUIRE NOW button and the website at the bottom.
+- COLOURS: use the Milan Power brand colours (deep purple #2a0b3d to #6B2391 at the top fading to white/lavender at the bottom, white text, a brighter purple #8e3fc8 highlight word), NOT the reference colours.
+- Milan Power logo at the TOP-LEFT and the official since-1987 badge at the TOP-RIGHT.
 - Do NOT copy its brand, logo, text, people or photos; product photos and details come ONLY from the Milan Power catalog.
 - Use Aarohi (model) ONLY if the reference uses a person/model; otherwise make the poster without a model.
 
@@ -155,7 +159,7 @@ def main():
     history = [h for h in history if h["date"] != a.date]  # re-running a day replaces it
     rng = random.Random(a.seed if a.seed is not None else f"{a.date}-{time.time()}")
     chosen, styles = pick(products, history, rng)
-    angles = rng.sample(ANGLES, 3)
+    angles = rng.sample(ANGLES, N)
 
     day = ROOT / "output" / a.date
     if day.exists():
@@ -164,7 +168,7 @@ def main():
     refs = []
     try:
         import references
-        refs = references.main(day, 3)
+        refs = references.main(day, N)
     except Exception as e:
         print("WARNING: no references today, using style library only:", e)
     brief, md = [], [f"# Milan Power — daily poster prompts — {a.date}\n"]

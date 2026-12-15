@@ -15,6 +15,7 @@ HIST = ROOT / "data" / "ref_history.json"
 
 
 LIB = ROOT / "reference_library"
+MASTER = ROOT / "reference_master.jpg"  # owner's fixed layout reference for every poster
 
 
 def from_library(used: set, rng) -> list[dict]:
@@ -31,6 +32,11 @@ def from_library(used: set, rng) -> list[dict]:
 
 
 def main(day: Path, k: int = 3, seed=None) -> list[dict]:
+    if MASTER.exists():  # owner's rule: every poster follows this one reference
+        used = set(json.loads(HIST.read_text())) if HIST.exists() else set()
+        ref = {"id": "master", "url": "reference_master.jpg", "title": "reference_master (owner's fixed layout)",
+               "image": str(MASTER), "saves": 0, "topic": "library"}
+        return save(day, [dict(ref) for _ in range(k)], used)
     rng = random.Random(seed or time.time())
     used = set(json.loads(HIST.read_text())) if HIST.exists() else set()
     lib = from_library(used, rng)
