@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-15",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "product": {
+    "id": 240,
+    "slug": "MjQw",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjQw",
+    "title": "AIR COOLER ICE KING 110 ( GLASS TOP & PLASTIC TOP )",
+    "category": "MILAN POWER AIR COOLER",
+    "code": "ICE KING110",
+    "details": [
+     "Ice chamber for extra boosted cooling air output",
+     "Speed Settings: Usually 3 fan speeds (Low/Medium/High)",
+     "Four-way Air Deflection: To spread cool air throughout the room",
+     "Castor Wheels: For easy movement around the house",
+     "Water Level Indicator: To check tank level at a glance",
+     "Control Panel: Usually mechanical knobs or buttons on top",
+     "Room Size Suitability: Good for large rooms, living areas, patios, halls"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Xsm6v3p6DTf3UqL3vP1zDYOgHVVCbmAXtNfUPfPB.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//u2s3maLiHCZo2ufHGdbAtfp8bUwCzUvbGnB5haEJ.jpg"
+    ]
+   },
+   "style": {
+    "id": "monochrome-accent",
+    "name": "Monochrome + One Accent",
+    "look": "Black-and-white minimal layout, product photo shown in full colour as the only colourful element, one brand-purple accent bar, huge negative space, ultra-premium Apple-like restraint.",
+    "palette": "white #FFFFFF, black #000, grey #8A8A8A, purple #6B2391 accent only",
+    "fonts": "Inter (very light + very bold weights)",
+    "logo": "purple"
+   },
+   "angle": "Premium quality at the right price",
+   "reference": {
+    "id": "lib:ref04-model-holding-product.jpg",
+    "url": "reference_library/ref04-model-holding-product.jpg",
+    "title": "ref04-model-holding-product",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref04-model-holding-product.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "product": {
+    "id": 207,
+    "slug": "MjA3",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjA3",
+    "title": "MILAN POWER M.S. MODULAR BOX WHITE GOLD ( 18 GAUGE )",
+    "category": "M.S. MODULAR BOX GOLD",
+    "code": "MSG012543",
+    "details": [
+     "HEAVY G.I. SHEET",
+     "MAKE IN INDIA",
+     "SUPER PREMIUM PRODUCT LONG DURABILITY",
+     "SUITABLE FOR HOME, SHOPES, FACTORY, ANY COMMERCIAL & HOME USE"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//lUJ0B0GOsvqjsNOjFridZD4Oq3TVE82bXISM3Dob.jpg"
+    ]
+   },
+   "style": {
+    "id": "swiss-grid",
+    "name": "Swiss Grid Modernist",
+    "look": "Strict modernist grid, oversized bold headline set flush-left, product in a clean square block, numbered spec list, one strong colour block. Calm, intelligent, German-engineering mood.",
+    "palette": "off-white #F5F3EE, black #111, brand purple #6B2391, signal red #E63B2E used sparingly",
+    "fonts": "Archivo / Inter Tight",
+    "logo": "purple"
+   },
+   "angle": "Power your projects with confidence",
+   "reference": {
+    "id": "lib:ref02-brown-window-story.jpg",
+    "url": "reference_library/ref02-brown-window-story.jpg",
+    "title": "ref02-brown-window-story",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref02-brown-window-story.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg"
+   ]
+  },
+  {
+   "slot": 3,
+   "product": {
+    "id": 252,
+    "slug": "MjUy",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjUy",
+    "title": "ELECTRIC IRON PRESS PLANCHA",
+    "category": "MILAN POWER IRON PRESS",
+    "code": "PLANCHA",
+    "details": [
+     "Home ironing",
+     "Tailoring shops / Laundry & dry-cleaning units",
+     "Hostels, hotels & commercial use",
+     "Fast heating element",
+     "Uniform heat distribution",
+     "Heavy-duty and durable body",
+     "Energy efficient performance",
+     "Easy-to-use and safe design",
+     "Suitable for all fabric types"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//axlrQCnkNBNJZTDXTdx2dIDKTUXovR1qemRDg4dv.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//nPj52ZVfkAfaTNcoTEfnscQIqINteSc16DwasZOj.jpg"
+    ]
+   },
+   "style": {
+    "id": "split-panel",
+    "name": "Split Panel Duo",
+    "look": "Poster split vertically or horizontally into two panels: one solid brand-purple panel with headline and specs, one light panel with the product photo(s). If the product has a variant photo, show both side by side.",
+    "palette": "brand purple #6B2391, lavender #EDE4F5, white, charcoal",
+    "fonts": "Poppins",
+    "logo": "white on purple panel"
+   },
+   "angle": "Dealer favourite: quality that sells itself",
+   "reference": {
+    "id": "lib:ref01-red-floating-shoe-stripes.jpg",
+    "url": "reference_library/ref01-red-floating-shoe-stripes.jpg",
+    "title": "ref01-red-floating-shoe-stripes",
+    "image": "/home/user/OpenMontage/milan_posters/reference_library/ref01-red-floating-shoe-stripes.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref3.jpg"
+   },
+   "photos": [
+    "p3/img1.jpg",
+    "p3/img2.jpg"
+   ]
+  }
+ ]
+}

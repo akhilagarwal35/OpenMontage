@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-15
+
+| <a href="output/2026-12-15/p1/poster.jpg"><img src="output/2026-12-15/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-15/p2/poster.jpg"><img src="output/2026-12-15/p2/poster.jpg" width="260"></a> | <a href="output/2026-12-15/p3/poster.jpg"><img src="output/2026-12-15/p3/poster.jpg" width="260"></a> |
+|---|---|---|
+| **Air Cooler Ice King 110 ( Glass Top & Plastic Top )**<br>Monochrome + One Accent | **Milan Power M.S. Modular Box White Gold ( 18 Gauge )**<br>Swiss Grid Modernist | **Electric Iron Press Plancha**<br>Split Panel Duo |
+
+[Prompts for this day](output/2026-12-15/prompts.md)
+
+
 ## 2026-12-14
 
 | <a href="output/2026-12-14/p1/poster.jpg"><img src="output/2026-12-14/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-14/p2/poster.jpg"><img src="output/2026-12-14/p2/poster.jpg" width="260"></a> | <a href="output/2026-12-14/p3/poster.jpg"><img src="output/2026-12-14/p3/poster.jpg" width="260"></a> |

@@ -1,0 +1,29 @@
+[
+ {
+  "id": "lib:ref04-model-holding-product.jpg",
+  "url": "reference_library/ref04-model-holding-product.jpg",
+  "title": "ref04-model-holding-product",
+  "image": "/home/user/OpenMontage/milan_posters/reference_library/ref04-model-holding-product.jpg",
+  "saves": 0,
+  "topic": "library",
+  "file": "refs/ref1.jpg"
+ },
+ {
+  "id": "lib:ref02-brown-window-story.jpg",
+  "url": "reference_library/ref02-brown-window-story.jpg",
+  "title": "ref02-brown-window-story",
+  "image": "/home/user/OpenMontage/milan_posters/reference_library/ref02-brown-window-story.jpg",
+  "saves": 0,
+  "topic": "library",
+  "file": "refs/ref2.jpg"
+ },
+ {
+  "id": "lib:ref01-red-floating-shoe-stripes.jpg",
+  "url": "reference_library/ref01-red-floating-shoe-stripes.jpg",
+  "title": "ref01-red-floating-shoe-stripes",
+  "image": "/home/user/OpenMontage/milan_posters/reference_library/ref01-red-floating-shoe-stripes.jpg",
+  "saves": 0,
+  "topic": "library",
+  "file": "refs/ref3.jpg"
+ }
+]
