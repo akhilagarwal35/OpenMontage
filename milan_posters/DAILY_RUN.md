@@ -1,4 +1,4 @@
-# Daily run: 3 Milan Power promotional posters
+# Daily run: 2 Milan Power promotional posters
 
 These are the steps the scheduled Claude session follows every day. Work from this folder (`milan_posters/`).
 
@@ -7,11 +7,11 @@ These are the steps the scheduled Claude session follows every day. Work from th
 pip install pillow >/dev/null 2>&1 || true
 python3 daily.py            # today's date in India (Asia/Kolkata)
 ```
-This picks 3 random products from 3 different categories. A product isn't repeated until all ~262 have been used. It also picks 3 different styles from `styles.json`, never the same as yesterday's, and writes:
-- `output/<date>/prompts.md`: the 3 poster prompts (also `pN/prompt.txt`)
+This picks 2 random products from different categories. A product isn't repeated until all ~262 have been used. It also picks styles from `styles.json`, never the same as yesterday's, and writes:
+- `output/<date>/prompts.md`: the poster prompts (also `pN/prompt.txt`)
 - `output/<date>/brief.json`: product data, style and headline angle per poster
 - `output/<date>/pN/img1.jpg …`: the real catalog photos
-- `output/<date>/refs/ref1.jpg … ref3.jpg` + `refs.json`: **3 design-reference posters picked at random by `daily.py` from the owner's 15 posters in `reference_library/`** (each used once before any repeats). Poster N follows refN. **Never fetch references from Pinterest or anywhere else** (owner's rule).
+- `output/<date>/refs/ref1.jpg, ref2.jpg` + `refs.json`: copies of the owner's fixed layout `reference_master.jpg`. **Never fetch references from Pinterest or anywhere else** (owner's rule).
 
 ## 1a. References (OWNER'S RULE, 15 Dec 2026)
 - **Only 2 posters a day**, 2 different products (`daily.py` does this).
@@ -48,7 +48,7 @@ For each `pN`, read `pN/prompt.txt` and **look at every `pN/img*.jpg`** before d
 ```bash
 node render.mjs output/<date>
 ```
-This writes `pN/poster.jpg` (2160×2700, sharp enough for print and WhatsApp). **Open each poster.jpg (resize to ~540 px wide to view) and check it**: no overlapping text, product not cut off or floating oddly, product clearly the hero, logo + official badge visible, layout clearly follows its reference, Aarohi only where the reference suits a model (face and feet not cut), product bigger and brighter than everything else, no phone number, no empty areas, all text readable. Fix the HTML and re-render until all 3 are clean.
+This writes `pN/poster.jpg` (2160×2700, sharp enough for print and WhatsApp). **Open each poster.jpg (resize to ~540 px wide to view) and check it**: no overlapping text, product not cut off or floating oddly, product clearly the hero, logo + official badge visible, layout clearly follows its reference, Aarohi only where the reference suits a model (face and feet not cut), product bigger and brighter than everything else, no phone number, no empty areas, all text readable. Fix the HTML and re-render until both are clean.
 
 ## 4. Save
 Add the day to the gallery and commit (product photos are git-ignored):
