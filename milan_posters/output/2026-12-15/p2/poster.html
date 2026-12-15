@@ -3,35 +3,52 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1350px;overflow:hidden}
-body{font-family:Poppins,sans-serif;position:relative;background:#f6f3fb}
-.c{position:absolute;border-radius:50%}
+body{font-family:Poppins,sans-serif;position:relative;background:radial-gradient(ellipse at 40% 60%,#3a1252,#1c0729 60%,#12041b)}
+.c{position:absolute;border-radius:50%;overflow:hidden}
+/* brushed G.I. sheet texture inside circles */
+.c:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.045) 0 1px,transparent 1px 5px)}
+/* knock-out hole pattern (like the box's punched holes) */
+.holes{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(200,160,255,.13) 0 9px,transparent 10px),radial-gradient(circle,rgba(200,160,255,.07) 0 13px,transparent 14px);background-size:90px 90px,90px 90px;background-position:0 0,45px 45px;-webkit-mask:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.15) 55%,rgba(0,0,0,.6));mask:linear-gradient(180deg,rgba(0,0,0,.9),rgba(0,0,0,.15) 55%,rgba(0,0,0,.6))}
+svg.bp{position:absolute;inset:0}
 .logo{position:absolute;top:44px;right:56px;height:92px;filter:brightness(0) invert(1)}
 .badge{position:absolute;top:40px;left:56px;width:140px}
-.h{position:absolute;top:200px;left:56px;font-size:112px;font-weight:900;line-height:.95;color:#fff;letter-spacing:-2px;text-shadow:0 6px 20px rgba(60,10,90,.25)}
-.k{position:absolute;top:430px;left:62px;font-size:26px;font-weight:600;letter-spacing:8px;color:#efe3ff}
-.glow{position:absolute;left:40px;top:520px;width:720px;height:620px;border-radius:50%;background:radial-gradient(ellipse,rgba(255,255,255,.5),rgba(255,255,255,0) 68%)}
-.swoosh{position:absolute;left:-60px;top:940px;width:900px;height:200px;border-radius:50%;background:linear-gradient(180deg,#ffffff,#e9e0f5);box-shadow:0 -10px 30px rgba(80,20,120,.15)}
-.hero{position:absolute;left:30px;top:610px;width:690px;filter:drop-shadow(0 28px 26px rgba(60,10,90,.5)) drop-shadow(0 0 2px rgba(80,30,110,.5))}
-.list{position:absolute;right:50px;top:560px;width:270px}
-.it{display:flex;gap:14px;margin-bottom:34px;color:#fff}
-.it i{flex:none;width:54px;height:54px;border-radius:50%;border:2px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:22px}
+.h{position:absolute;top:190px;left:56px;font-size:118px;font-weight:900;line-height:.92;color:#fff;letter-spacing:-2px}
+.h span{display:block;font-size:150px;background:linear-gradient(180deg,#fff,#e6d2ff);-webkit-background-clip:text;color:transparent}
+.k{position:absolute;top:500px;left:62px;font-size:30px;font-weight:600;letter-spacing:9px;color:#d6b8ff}
+.k b{color:#f0c75e}
+.spot{position:absolute;left:-60px;top:430px;width:960px;height:760px;background:radial-gradient(ellipse at 50% 60%,rgba(225,195,255,.75),rgba(160,90,220,.35) 38%,rgba(0,0,0,0) 65%)}
+.beam{position:absolute;left:200px;top:0;width:480px;height:1100px;background:linear-gradient(180deg,rgba(255,255,255,.0),rgba(230,210,255,.12) 60%,rgba(255,255,255,0));clip-path:polygon(40% 0,60% 0,100% 100%,0 100%)}
+.pod{position:absolute;left:40px;top:1000px;width:700px;height:120px;border-radius:50%;background:radial-gradient(ellipse at 50% 30%,#4a1d66,#22092f 70%);box-shadow:0 0 0 2px rgba(214,184,255,.35),0 30px 50px rgba(0,0,0,.6)}
+.ring{position:absolute;left:40px;top:1000px;width:700px;height:120px;border-radius:50%;box-shadow:0 0 40px 6px rgba(190,130,255,.45)}
+.hero{position:absolute;left:30px;top:690px;width:720px;filter:drop-shadow(0 26px 22px rgba(0,0,0,.7)) drop-shadow(0 0 26px rgba(225,200,255,.45))}
+.list{position:absolute;right:46px;top:640px;width:265px}
+.it{display:flex;gap:14px;margin-bottom:32px;color:#fff}
+.it i{flex:none;width:54px;height:54px;border-radius:50%;border:2px solid #f0c75e;color:#f0c75e;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:20px;font-weight:700}
 .it b{display:block;font-size:20px;font-weight:700;line-height:1.2}
-.it small{font-size:15px;color:#e6d6ff;line-height:1.3}
-.script{position:absolute;left:60px;bottom:110px;font-family:'Great Vibes',cursive;font-size:64px;color:#6B2391;line-height:1}
-.name{position:absolute;left:62px;bottom:56px;font-size:17px;font-weight:600;color:#6b5a80;letter-spacing:1px}
-.web{position:absolute;right:50px;bottom:48px;background:#fff;border-radius:40px;padding:14px 30px;font-size:22px;font-weight:800;color:#6B2391;box-shadow:0 10px 24px rgba(40,0,70,.25)}
+.it small{font-size:15px;color:#cdb6ea;line-height:1.3}
+.script{position:absolute;left:60px;bottom:100px;font-family:'Great Vibes',cursive;font-size:62px;color:#f0c75e;line-height:1}
+.name{position:absolute;left:62px;bottom:52px;font-size:17px;font-weight:600;color:#b9a2d4;letter-spacing:1px}
+.web{position:absolute;right:46px;bottom:44px;background:#f0c75e;border-radius:40px;padding:14px 30px;font-size:22px;font-weight:800;color:#2a0b3d}
 </style></head><body>
-<div class="c" style="right:-380px;top:-300px;width:1300px;height:1300px;background:radial-gradient(circle at 40% 40%,#9b5cd0,#6B2391 70%)"></div>
-<div class="c" style="left:-260px;top:-260px;width:820px;height:820px;background:radial-gradient(circle at 60% 60%,#8a47c2,#5a1c7c)"></div>
-<div class="c" style="right:-160px;bottom:-200px;width:720px;height:720px;background:radial-gradient(circle,#7c36b0,#4f1870)"></div>
-<div class="c" style="left:-200px;top:560px;width:700px;height:500px;background:radial-gradient(circle,#b48ae0,#8a47c2 60%,rgba(138,71,194,0) 72%)"></div>
-<div class="c" style="right:260px;top:470px;width:120px;height:120px;background:rgba(255,255,255,.12)"></div>
+<div class="c" style="right:-420px;top:-340px;width:1300px;height:1300px;background:radial-gradient(circle at 40% 40%,#5a2280,#36104d 70%)"></div>
+<div class="c" style="left:-280px;top:-280px;width:820px;height:820px;background:radial-gradient(circle at 60% 60%,#4b1a6c,#2a0b3d)"></div>
+<div class="c" style="right:-180px;bottom:-220px;width:720px;height:720px;background:radial-gradient(circle,#4b1a6c,#24082f)"></div>
+<div class="holes"></div>
+<svg class="bp" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" stroke="rgba(214,184,255,.22)" stroke-width="2">
+ <!-- outline sketches of modular boxes with knock-outs -->
+ <g transform="translate(830 300) rotate(8)"><rect x="0" y="0" width="170" height="130" rx="6"/><rect x="14" y="14" width="142" height="102" rx="4"/><circle cx="55" cy="65" r="16"/><circle cx="115" cy="65" r="16"/></g>
+ <g transform="translate(720 1130) rotate(-6)"><rect x="0" y="0" width="210" height="120" rx="6"/><circle cx="60" cy="60" r="18"/><circle cx="150" cy="60" r="18"/><path d="M0 0 L30 -24 L240 -24 L210 0 M240 -24 L240 96 L210 120"/></g>
+ <g transform="translate(60 590) rotate(-10)"><rect x="0" y="0" width="120" height="90" rx="5"/><circle cx="60" cy="45" r="14"/></g>
+ <path d="M0 1240 H1080 M0 1300 H1080" stroke-dasharray="6 10"/>
+</svg>
+<div class="beam"></div>
 <img class="logo" src="../../../assets/logo_white.png">
 <img class="badge" src="../../../assets/badge_1987.png">
-<div class="h">BUILT<br>STRONG</div>
-<div class="k">M.S. MODULAR BOX</div>
-<div class="glow"></div>
-<div class="swoosh"></div>
+<div class="h">M.S. MODULAR<span>BOX</span></div>
+<div class="k">BUILT STRONG · <b>18 GAUGE</b></div>
+<div class="spot"></div>
+<div class="ring"></div>
+<div class="pod"></div>
 <img class="hero" src="img1_cut.png">
 <div class="list">
  <div class="it"><i>▣</i><div><b>Heavy G.I. Sheet</b><small>Strong metal build</small></div></div>
