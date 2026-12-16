@@ -57,6 +57,34 @@ def cutout(im: Image.Image, session) -> Image.Image:
     return rgba.crop(solid.getbbox() or (0, 0, *im.size))
 
 
+def white_bg_cutout(im: Image.Image, thr=246):
+    """For catalog photos on a plain white background: remove only the white area connected to the
+    image border, so white/light parts of the product (boxes, panels) are kept whole."""
+    import numpy as np
+    from scipy import ndimage as nd
+    from PIL import ImageFilter
+    a = np.asarray(im.convert("RGB")).astype(int)
+    white = (a.min(axis=2) >= thr) & ((a.max(axis=2) - a.min(axis=2)) < 10)
+    lab, _ = nd.label(white)
+    border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    fg = nd.binary_opening(~np.isin(lab, list(border)), iterations=2)
+    l2, n2 = nd.label(fg)
+    if n2:
+        sizes = nd.sum(fg, l2, range(1, n2 + 1))
+        fg = np.isin(l2, [i + 1 for i, v in enumerate(sizes) if v > 0.002 * fg.size])
+    fg = nd.binary_fill_holes(fg)
+    m = Image.fromarray((fg * 255).astype("uint8"))
+    out = im.convert("RGBA"); out.putalpha(m.filter(ImageFilter.GaussianBlur(1.2)))
+    return out.crop(m.getbbox() or (0, 0, *im.size))
+
+
+def has_white_bg(im: Image.Image) -> bool:
+    import numpy as np
+    a = np.asarray(im.convert("L"))
+    edge = np.concatenate([a[:8].ravel(), a[-8:].ravel(), a[:, :8].ravel(), a[:, -8:].ravel()])
+    return (edge >= 245).mean() > 0.9
+
+
 def main(day: Path):
     from rembg import new_session
     m, sess = model(), new_session("isnet-general-use")
@@ -66,7 +94,8 @@ def main(day: Path):
             im.thumbnail((1200, 1200), Image.LANCZOS)
         hd = upscale(m, im)
         hd.save(f.with_name(f.stem + "_hd.jpg"), quality=93)
-        cutout(hd, sess).save(f.with_name(f.stem + "_cut.png"), optimize=True)
+        cut = white_bg_cutout(hd) if has_white_bg(hd) else cutout(hd, sess)
+        cut.save(f.with_name(f.stem + "_cut.png"), optimize=True)
         print(f"{f.relative_to(day)}: {im.size} -> {hd.size} (+ cut-out)")
 
 
