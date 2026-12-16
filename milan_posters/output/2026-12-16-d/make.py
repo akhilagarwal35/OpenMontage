@@ -2,16 +2,16 @@ import sys; sys.path.insert(0,'/home/user/OpenMontage/milan_posters')
 from pathlib import Path
 from master_template2 import page
 D=Path(__file__).resolve().parent
-COL=[('RED','#e02424'),('YELLOW','#facc15'),('BLUE','#2563eb'),('GREEN','#16a34a'),('WHITE','#ffffff'),('GREY','#9ca3af')]
+COL=[('लाल','#e02424'),('पीला','#facc15'),('नीला','#2563eb'),('हरा','#16a34a'),('सफ़ेद','#ffffff'),('ग्रे','#9ca3af')]
 (D/'p1/poster.html').write_text(page(
- [('img1_solid.png','left:545px;top:660px;width:490px')],
- 'MILAN POWER','TRIPLE','LAYER','HOUSE WIRE','0.75 – 35 SQ MM',
- 'CONFORMS TO','IS 694',': 1990',
- [('layers','TRIPLE LAYER<br>INSULATION','Better strength &amp; high insulation resistance.'),('cu','99.98% PURE<br>COPPER','Electrolytic grade, 60% extra annealing.'),('bolt','100% COPPER<br>CONDUCTIVITY','High flexibility due to uniform bunching.'),('shield','FR, ANTI RODENT<br>&amp; ANTI TERMITE','India\'s advance FR insulated wire.')],
- 'AVAILABLE COLOURS',colours=COL,code='CODE 000001',qr=30))
+ [('img1_solid.png','left:545px;top:590px;width:500px')],
+ 'मिलन पावर','ट्रिपल','लेयर','हाउस वायर','0.75 – 35 वर्ग मिमी',
+ '','','',
+ [('layers','ट्रिपल लेयर<br>इंसुलेशन','ज़्यादा मज़बूती, हाई इंसुलेशन रेज़िस्टेंस।'),('cu','99.98% शुद्ध<br>कॉपर','इलेक्ट्रोलिटिक ग्रेड, 60% एक्स्ट्रा एनीलिंग।'),('bolt','100% कॉपर<br>कंडक्टिविटी','एक-समान बंचिंग से ज़्यादा फ्लेक्सिबल।'),('shield','FR, चूहा और<br>दीमक रोधी','IS 694:1990 के अनुसार।')],
+ 'उपलब्ध रंग',colours=COL,code='CODE 000001',qr=True))
 (D/'p2/poster.html').write_text(page(
- [('img1_solid.png','left:545px;top:650px;width:500px')],
- 'MILAN POWER','MARK','LINE','HOUSE WIRE','0.75 – 6 SQ MM',
- 'PURE','99.98%','COPPER',
- [('layers','TRIPLE LAYER<br>INSULATION','Better strength &amp; high insulation resistance.'),('bolt','100% COPPER<br>CONDUCTIVITY','60% extra annealing, electrolytic grade.'),('tool','HIGH<br>FLEXIBILITY','Uniform bunching of strands.'),('shield','FR, ANTI RODENT<br>&amp; ANTI TERMITE','Conforms to IS 694:1990.')],
- 'AVAILABLE COLOURS',colours=COL,code='CODE BUIT010486',qr=30))
+ [('img1_solid.png','left:530px;top:600px;width:520px')],
+ 'मिलन पावर','मार्क','लाइन','हाउस वायर','0.75 – 6 वर्ग मिमी',
+ '','','',
+ [('layers','ट्रिपल लेयर<br>इंसुलेशन','ज़्यादा मज़बूती, हाई इंसुलेशन रेज़िस्टेंस।'),('cu','99.98% शुद्ध<br>कॉपर','100% कॉपर कंडक्टिविटी, 60% एक्स्ट्रा एनीलिंग।'),('tool','ज़्यादा<br>फ्लेक्सिबल','स्ट्रैंड्स की एक-समान बंचिंग।'),('shield','FR, चूहा और<br>दीमक रोधी','IS 694:1990 के अनुसार।')],
+ 'उपलब्ध रंग',colours=COL,code='CODE BUIT010486',qr=True))

@@ -22,7 +22,9 @@ This picks 2 random products from different categories. A product isn't repeated
 - The older layout `reference_master_nova.jpg` / `master_template.py` and the 15 posters in `reference_library/` are not used now.
 - **ORDER (owner's rule, 16 Dec):** products are NOT random any more. `daily.py` goes through the catalog in website order (category 1 item 1, item 2, ...), using `data/catalog_order.json` (refresh with `python3 catalog_order.py`) and the pointer in `data/sequence.json`. Discontinued items are skipped.
 - **AUDIENCE: electricians.** Feature rows should tell an electrician about the product's QUALITY and EFFICIENCY (pure copper, insulation, conductivity, lumen/watt, strength...), only from catalog facts.
-- **QR REWARD:** for HOUSE WIRE, MODULAR PLATE and LED LIGHTS, pass `qr=<amount>` to `page()` (yellow "ELECTRICIAN भाई / पैक का QR स्कैन करें / ₹X/- इनाम पाएँ" sticker). Amounts are in `data/qr_rewards.json`; `brief.json` has `qr_reward` per poster.
+- **LANGUAGE: the whole poster in HINDI** (owner's rule, 16 Dec): headline, pill, spec, feature rows, bar title and colour names in Devanagari (fonts Teko/Mukta are loaded by master_template2). Keep only the website, codes, numbers and units like IS 694 / FR in English. Logo stays the official PURPLE logo.
+- **QR REWARD:** for HOUSE WIRE, MODULAR PLATE and LED LIGHTS, pass `qr=True` to `page()`: the hexagon then shows "QR कोड स्कैन करें / और पाएँ / ₹30/- ₹50/- या ₹100/-" (`brief.json` `qr_reward` tells which products). Other products: hexagon shows one key catalog fact in Hindi.
+- **PRODUCT PLACEMENT:** product big, standing ON the purple podium (its bottom at about y=1050), never covering the headline pill, the spec line or the feature text. Check the render.
 - If a box cut-out looks see-through, fill it: see `output/2026-12-16-d` (`img1_solid.png`, scipy binary_fill_holes).
 - Don't put a warranty on posters unless the owner asks.
 - `data/discontinued.json`: products the owner discontinued. `daily.py` never picks them. When the owner says a product is discontinued, add it there.

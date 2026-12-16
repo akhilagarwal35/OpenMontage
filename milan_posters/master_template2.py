@@ -31,26 +31,27 @@ def page(heroes, small, big1, big2, pill, spec, hex_top, hex_big, hex_bot, featu
     else:
         bar = "".join(f'<div class="bi"><div class="bic">{svg(i,46)}</div><span>{l}</span></div>' for i, l in bar_items)
     qrb = ""
+    hex_html = f'<span>{hex_top}</span><b>{hex_big}</b><span>{hex_bot}</span><div class="st">★ ★ ★</div>'
     if qr:
-        qri = '<svg viewBox="0 0 48 48" width="54" height="54" fill="#2a0b4a"><rect x="4" y="4" width="16" height="16"/><rect x="28" y="4" width="16" height="16"/><rect x="4" y="28" width="16" height="16"/><rect x="8" y="8" width="8" height="8" fill="#ffd84d"/><rect x="32" y="8" width="8" height="8" fill="#ffd84d"/><rect x="8" y="32" width="8" height="8" fill="#ffd84d"/><rect x="28" y="28" width="6" height="6"/><rect x="38" y="28" width="6" height="6"/><rect x="33" y="33" width="6" height="6"/><rect x="28" y="38" width="6" height="6"/><rect x="38" y="38" width="6" height="6"/></svg>'
-        qrb = f'<div class="qr"><div class="qt">ELECTRICIAN भाई</div>{qri}<div class="qs">पैक का QR स्कैन करें</div><div class="qa">₹{qr}/-</div><div class="qs">इनाम पाएँ</div></div>'
+        qri = '<svg viewBox="0 0 48 48" width="58" height="58" fill="#2a0b4a"><rect x="4" y="4" width="16" height="16"/><rect x="28" y="4" width="16" height="16"/><rect x="4" y="28" width="16" height="16"/><rect x="8" y="8" width="8" height="8" fill="#fff"/><rect x="32" y="8" width="8" height="8" fill="#fff"/><rect x="8" y="32" width="8" height="8" fill="#fff"/><rect x="28" y="28" width="6" height="6"/><rect x="38" y="28" width="6" height="6"/><rect x="33" y="33" width="6" height="6"/><rect x="28" y="38" width="6" height="6"/><rect x="38" y="38" width="6" height="6"/></svg>'
+        hex_html = f'<div class="qh">{qri}<div class="q1">QR कोड स्कैन करें</div><div class="q2">और पाएँ</div><div class="q3">₹30/-  ₹50/-</div><div class="q4">या ₹100/-</div></div>'
     return f'''<!DOCTYPE html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@500;600;700;800&family=Hind:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Teko:wght@500;600;700&family=Montserrat:wght@500;600;700;800&family=Mukta:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:1080px;height:1350px;overflow:hidden}}
-body{{font-family:Montserrat,Hind,sans-serif;position:relative;background:linear-gradient(160deg,#ffffff 0%,#f3f2f5 60%,#ebe8ef 100%)}}
+body{{font-family:Montserrat,Mukta,sans-serif;position:relative;background:linear-gradient(160deg,#ffffff 0%,#f3f2f5 60%,#ebe8ef 100%)}}
 .sw{{position:absolute;border-radius:50%}}
 .dots{{position:absolute;right:0;top:520px;width:420px;height:420px;background-image:radial-gradient(circle,rgba(255,255,255,.35) 2px,transparent 2.5px);background-size:14px 14px;-webkit-mask:radial-gradient(circle at 100% 50%,#000,transparent 70%);mask:radial-gradient(circle at 100% 50%,#000,transparent 70%)}}
 .logo{{position:absolute;top:44px;left:50px;width:330px}}
 .badge{{position:absolute;top:34px;left:440px;width:180px}}
 .hex{{position:absolute;top:0;right:40px;width:270px;height:400px;background:#4a1688;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%)}}
 .hex .in{{position:absolute;left:24px;right:24px;top:70px;height:290px;background:#fff;clip-path:polygon(50% 0,100% 20%,100% 70%,50% 100%,0 70%,0 20%);text-align:center;padding-top:62px;color:#2a0b4a}}
-.hex .in b{{display:block;font-family:Oswald;font-weight:700;font-size:62px;line-height:1;color:#4a1688}}
-.hex .in span{{display:block;font-family:Oswald;font-weight:600;font-size:22px;letter-spacing:1px;line-height:1.2}}
+.hex .in b{{display:block;font-family:Oswald,Teko;font-weight:700;font-size:62px;line-height:1;color:#4a1688}}
+.hex .in span{{display:block;font-family:Oswald,Teko;font-weight:600;font-size:22px;letter-spacing:1px;line-height:1.2}}
 .hex .st{{color:#4a1688;font-size:20px;letter-spacing:6px;margin-top:8px}}
-.small{{position:absolute;top:250px;left:56px;font-family:Oswald;font-weight:600;font-size:64px;color:#1c1530;line-height:1}}
-.big{{position:absolute;top:320px;left:50px;font-family:Oswald;font-weight:700;font-size:150px;line-height:.92;color:#4a1688;letter-spacing:-1px}}
+.small{{position:absolute;top:250px;left:56px;font-family:Oswald,Teko;font-weight:600;font-size:64px;color:#1c1530;line-height:1}}
+.big{{position:absolute;top:318px;left:50px;font-family:Oswald,Teko;font-weight:700;font-size:150px;line-height:.95;color:#4a1688;letter-spacing:-1px}}
 .pill{{display:inline-block;vertical-align:middle;margin-left:14px;font-size:70px;line-height:1;padding:12px 26px;color:#fff;background:linear-gradient(90deg,#4a1688,#7b3fd0 70%,rgba(123,63,208,0));letter-spacing:1px}}
 .rule{{position:absolute;top:610px;left:56px;width:470px;height:2px;background:#5a2a9a;opacity:.6}}
 .spec{{position:absolute;top:626px;left:56px;font-family:Montserrat;font-weight:800;font-size:56px;color:#111}}
@@ -69,10 +70,15 @@ body{{font-family:Montserrat,Hind,sans-serif;position:relative;background:linear
 .bi:first-child{{border-left:0}}
 .bic{{color:#4a1688}}
 .dot{{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 0 0 4.5px #cfc3e2}}
+.qh{{margin-top:-34px;display:flex;flex-direction:column;align-items:center;font-family:Mukta,sans-serif;color:#2a0b4a}}
+.q1{{font-size:23px;font-weight:800;line-height:1.1;margin-top:4px}}
+.q2{{font-size:19px;font-weight:700;line-height:1.1;color:#4a1688}}
+.q3{{font-family:Oswald;font-size:38px;font-weight:700;line-height:1.05;color:#4a1688;white-space:pre}}
+.q4{{font-family:Mukta,sans-serif;font-size:30px;font-weight:800;line-height:1;color:#c8102e}}
 .qr{{position:absolute;right:34px;top:415px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff07a,#ffd400 55%,#f2b600);box-shadow:0 0 0 6px #fff,0 0 0 9px #4a1688,0 18px 30px rgba(60,20,110,.35);text-align:center;font-family:Hind,Montserrat,sans-serif;color:#2a0b4a;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);z-index:4}}
 .qt{{font-size:15px;font-weight:700;background:#4a1688;color:#fff;padding:2px 10px;border-radius:10px;margin-bottom:4px}}
 .qs{{font-size:16px;font-weight:700;line-height:1.1}}
-.qa{{font-family:Oswald;font-size:46px;font-weight:700;line-height:1;color:#4a1688}}
+.qa{{font-family:Oswald,Teko;font-size:46px;font-weight:700;line-height:1;color:#4a1688}}
 .web{{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:18px;font-weight:700;letter-spacing:4px;color:#4a1688}}
 .code{{position:absolute;bottom:28px;right:40px;font-size:12px;color:#9a8fb0;letter-spacing:1px}}
 </style></head><body>
@@ -82,7 +88,7 @@ body{{font-family:Montserrat,Hind,sans-serif;position:relative;background:linear
 <div class="dots"></div>
 <img class="logo" src="../../../assets/logo_purple.png">
 <img class="badge" src="../../../assets/badge_1987.png">
-<div class="hex"><div class="in"><span>{hex_top}</span><b>{hex_big}</b><span>{hex_bot}</span><div class="st">★ ★ ★</div></div></div>
+<div class="hex"><div class="in">{hex_html}</div></div>
 <div class="small">{small}</div>
 <div class="big">{big1}<br>{big2}<span class="pill">{pill}</span></div>
 <div class="rule"></div>
