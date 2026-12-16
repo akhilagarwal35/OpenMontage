@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-16-d",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "qr_reward": 30,
+   "product": {
+    "id": 2,
+    "slug": "Mg%3D%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/Mg%3D%3D",
+    "title": "MILAN POWER TRIPLE LAYER HOUSE WIRE",
+    "category": "MULTI STRAND HOUSE WIRE",
+    "code": "000001",
+    "details": [
+     "Available in sizes :- 0.75 mm, 1.0 mm, 1.5 mm, 2.5 mm, 4.0 mm, 6.0 mm, 10.0 mm, 16.0 mm, 25.0 mm, 35.0 mm",
+     "Available in Color :- Red, Yellow, Blue, Green, White, Grey - 100% Copper conductivity",
+     "Confirms to IS 694:1990 - India's Advance FR insulated wire",
+     "Anti Rodent and Anti Termite",
+     "High flexibility due to uniform bunching",
+     "Triple layer in insulation provides better strength - 99.98% pure electrolytic grade copper with 60% extra annealing",
+     "High Insulation Resistance"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//13TVVR2HQmukGms24pjy4Mn6kh0Y41nfOmwWtvWU.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//TkRRCwvR92KOjYwpSEw1e6BCjVvbjlltg8DWsg9u.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//EhfiMs7z5qgz8oeXsS0VTSOXUJ1SXXS1ZhMilYYI.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//qsvEdaOk0WwijQXiN0Y4jEaobzZMMEhWuSFngcWa.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//ZbRwfOsk58gjGvIMuQ6HRyWATJAIQt0200kenwrT.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//XVPIniAtmn4dqNyEnOkmv1l0APP5KXFaqRczdU64.jpg"
+    ]
+   },
+   "style": {
+    "id": "copper-warm",
+    "name": "Warm Copper Luxe",
+    "look": "Warm cream background with copper/bronze metallic gradients and fine copper lines, product on a soft pedestal, elegant serif headline. Signals pure copper and long-lasting quality.",
+    "palette": "cream #FBF6EF, copper #B87333, dark brown #3B2416, brand purple #6B2391 accent",
+    "fonts": "Cormorant Garamond (headline) / Lato",
+    "logo": "purple"
+   },
+   "angle": "Power your projects with confidence",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg",
+    "p1/img3.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "qr_reward": 30,
+   "product": {
+    "id": 96,
+    "slug": "OTY%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/OTY%3D",
+    "title": "MARK LINE HOUSE WIRE",
+    "category": "MULTI STRAND HOUSE WIRE",
+    "code": "BUIT010486",
+    "details": [
+     "Available in sizes :- 0.75 mm, 1.0 mm, 1.5 mm, 2.5 mm, 4.0 mm, 6.0 mm",
+     "Available in Color :- Red, Yellow, Blue, Green, White, Grey",
+     "100% Copper conductivity",
+     "Confirms to IS 694:1990",
+     "India's Advance FR insulated wire",
+     "Anti Rodent and Anti Termite",
+     "High flexibility due to uniform bunching",
+     "Triple layer in insulation provides better strength",
+     "99.98% pure electrolytic grade copper with 60% extra annealing",
+     "High Insulation Resistance"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//1JlhrYiM6Rp2VDR02yNRvj7Poyssv8o4RjzCQ3bl.png",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//De4apEFqrYB1ZLoiFmTSfCQCzW1fN9Uib5o97dGz.png"
+    ]
+   },
+   "style": {
+    "id": "swiss-grid",
+    "name": "Swiss Grid Modernist",
+    "look": "Strict modernist grid, oversized bold headline set flush-left, product in a clean square block, numbered spec list, one strong colour block. Calm, intelligent, German-engineering mood.",
+    "palette": "off-white #F5F3EE, black #111, brand purple #6B2391, signal red #E63B2E used sparingly",
+    "fonts": "Archivo / Inter Tight",
+    "logo": "purple"
+   },
+   "angle": "Premium quality at the right price",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg"
+   ]
+  }
+ ]
+}

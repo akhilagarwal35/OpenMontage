@@ -66,7 +66,42 @@ def shrink(path: Path, max_side: int = 1400) -> None:
 N = 2  # owner's rule: 2 posters a day, different products
 
 
+def qr_reward(p):
+    """Rs amount for the 'scan QR and get Rs X' offer, or None (data/qr_rewards.json)."""
+    f = ROOT / "data" / "qr_rewards.json"
+    if not f.exists():
+        return None
+    for r in json.loads(f.read_text())["rules"]:
+        t, c = p["title"].upper(), p.get("category", "").upper()
+        if any(k in t for k in r.get("match_title", [])) or any(k in c for k in r.get("match_category", [])):
+            return r["amount"]
+    return None
+
+
+def pick_sequential(products, rng):
+    """Owner's rule (16 Dec 2026): go through the catalog in website order (category 1, item 1, ...).
+    data/catalog_order.json is the order (catalog_order.py); data/sequence.json keeps the next position."""
+    order = json.loads((ROOT / "data" / "catalog_order.json").read_text())
+    stop = ROOT / "data" / "discontinued.json"
+    gone = {d["id"] for d in json.loads(stop.read_text())} if stop.exists() else set()
+    by_id = {p["id"]: p for p in products}
+    seq_f = ROOT / "data" / "sequence.json"
+    pos = json.loads(seq_f.read_text())["next"] if seq_f.exists() else 0
+    chosen, guard = [], 0
+    while len(chosen) < N and guard < 2 * len(order):
+        o = order[pos % len(order)]
+        pos += 1; guard += 1
+        if o["id"] in gone or o["id"] not in by_id:
+            continue
+        chosen.append(by_id[o["id"]])
+    seq_f.write_text(json.dumps({"next": pos % len(order), "_note": "next index in catalog_order.json"}, indent=1))
+    styles = rng.sample(STYLES, N)
+    return chosen, styles
+
+
 def pick(products, history, rng):
+    if (ROOT / "data" / "catalog_order.json").exists():
+        return pick_sequential(products, rng)
     stop = ROOT / "data" / "discontinued.json"  # owner said these are discontinued: never use
     if stop.exists():
         gone = {d["id"] for d in json.loads(stop.read_text())}
@@ -185,7 +220,11 @@ def main():
         ref = refs[i - 1] if len(refs) >= i else None
         prompt = prompt_for(p, s, ang, len(imgs), ref)
         (pdir / "prompt.txt").write_text(prompt)
-        brief.append({"slot": i, "product": p, "style": s, "angle": ang, "reference": ref,
+        reward = qr_reward(p)
+        if reward:
+            prompt += f"\n\nQR OFFER (owner's rule): show clearly 'Scan the QR on the pack and get Rs {reward}/-' for electricians."
+            (pdir / "prompt.txt").write_text(prompt)
+        brief.append({"slot": i, "qr_reward": reward, "product": p, "style": s, "angle": ang, "reference": ref,
                       "photos": [f"p{i}/img{k}.jpg" for k in range(1, len(imgs) + 1)]})
         refline = f" · Reference: [{ref["title"]}]({ref['url']})" if ref else ""
         md.append(f"## Poster {i}: {p['title']}\nStyle: **{s['name']}**{refline} · Catalog: {p['url']}\n\n```\n{prompt}\n```\n")

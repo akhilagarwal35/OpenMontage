@@ -94,5 +94,16 @@
    "monochrome-accent",
    "swiss-grid"
   ]
+ },
+ {
+  "date": "2026-12-16-d",
+  "products": [
+   2,
+   96
+  ],
+  "styles": [
+   "copper-warm",
+   "swiss-grid"
+  ]
  }
 ]

@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-16-d
+
+| <a href="output/2026-12-16-d/p1/poster.jpg"><img src="output/2026-12-16-d/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-16-d/p2/poster.jpg"><img src="output/2026-12-16-d/p2/poster.jpg" width="260"></a> |
+|---|---|
+| **Milan Power Triple Layer House Wire**<br>Warm Copper Luxe | **Mark Line House Wire**<br>Swiss Grid Modernist |
+
+[Prompts for this day](output/2026-12-16-d/prompts.md)
+
+
 ## 2026-12-16-c
 
 | <a href="output/2026-12-16-c/p1/poster.jpg"><img src="output/2026-12-16-c/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-16-c/p2/poster.jpg"><img src="output/2026-12-16-c/p2/poster.jpg" width="260"></a> |

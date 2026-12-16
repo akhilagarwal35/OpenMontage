@@ -21,7 +21,7 @@ ICON2.update({
 def svg(k, size=40):
     return f'<svg viewBox="0 0 48 48" width="{size}" height="{size}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">{ICON2[k]}</svg>'
 
-def page(heroes, small, big1, big2, pill, spec, hex_top, hex_big, hex_bot, features, bar_title, bar_items=None, colours=None, code=""):
+def page(heroes, small, big1, big2, pill, spec, hex_top, hex_big, hex_bot, features, bar_title, bar_items=None, colours=None, code="", qr=None):
     """heroes: list of (src, css). features: 4 x (icon, title_html, desc). bar_items: list of (icon, label_html).
     colours: list of (name, css colour) for an AVAILABLE COLOURS bar instead of bar_items."""
     imgs = "".join(f'<img class="hero" src="{s}" style="{c}">' for s, c in heroes)
@@ -30,12 +30,16 @@ def page(heroes, small, big1, big2, pill, spec, hex_top, hex_big, hex_bot, featu
         bar = "".join(f'<div class="bi"><span class="dot" style="background:{c}"></span><span>{n}</span></div>' for n, c in colours)
     else:
         bar = "".join(f'<div class="bi"><div class="bic">{svg(i,46)}</div><span>{l}</span></div>' for i, l in bar_items)
+    qrb = ""
+    if qr:
+        qri = '<svg viewBox="0 0 48 48" width="54" height="54" fill="#2a0b4a"><rect x="4" y="4" width="16" height="16"/><rect x="28" y="4" width="16" height="16"/><rect x="4" y="28" width="16" height="16"/><rect x="8" y="8" width="8" height="8" fill="#ffd84d"/><rect x="32" y="8" width="8" height="8" fill="#ffd84d"/><rect x="8" y="32" width="8" height="8" fill="#ffd84d"/><rect x="28" y="28" width="6" height="6"/><rect x="38" y="28" width="6" height="6"/><rect x="33" y="33" width="6" height="6"/><rect x="28" y="38" width="6" height="6"/><rect x="38" y="38" width="6" height="6"/></svg>'
+        qrb = f'<div class="qr"><div class="qt">ELECTRICIAN भाई</div>{qri}<div class="qs">पैक का QR स्कैन करें</div><div class="qa">₹{qr}/-</div><div class="qs">इनाम पाएँ</div></div>'
     return f'''<!DOCTYPE html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@500;600;700;800&family=Hind:wght@600;700&display=swap" rel="stylesheet">
 <style>
 *{{margin:0;padding:0;box-sizing:border-box}}
 html,body{{width:1080px;height:1350px;overflow:hidden}}
-body{{font-family:Montserrat,sans-serif;position:relative;background:linear-gradient(160deg,#ffffff 0%,#f3f2f5 60%,#ebe8ef 100%)}}
+body{{font-family:Montserrat,Hind,sans-serif;position:relative;background:linear-gradient(160deg,#ffffff 0%,#f3f2f5 60%,#ebe8ef 100%)}}
 .sw{{position:absolute;border-radius:50%}}
 .dots{{position:absolute;right:0;top:520px;width:420px;height:420px;background-image:radial-gradient(circle,rgba(255,255,255,.35) 2px,transparent 2.5px);background-size:14px 14px;-webkit-mask:radial-gradient(circle at 100% 50%,#000,transparent 70%);mask:radial-gradient(circle at 100% 50%,#000,transparent 70%)}}
 .logo{{position:absolute;top:44px;left:50px;width:330px}}
@@ -65,6 +69,10 @@ body{{font-family:Montserrat,sans-serif;position:relative;background:linear-grad
 .bi:first-child{{border-left:0}}
 .bic{{color:#4a1688}}
 .dot{{width:40px;height:40px;border-radius:50%;box-shadow:0 0 0 3px #fff,0 0 0 4.5px #cfc3e2}}
+.qr{{position:absolute;right:34px;top:415px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff07a,#ffd400 55%,#f2b600);box-shadow:0 0 0 6px #fff,0 0 0 9px #4a1688,0 18px 30px rgba(60,20,110,.35);text-align:center;font-family:Hind,Montserrat,sans-serif;color:#2a0b4a;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-8deg);z-index:4}}
+.qt{{font-size:15px;font-weight:700;background:#4a1688;color:#fff;padding:2px 10px;border-radius:10px;margin-bottom:4px}}
+.qs{{font-size:16px;font-weight:700;line-height:1.1}}
+.qa{{font-family:Oswald;font-size:46px;font-weight:700;line-height:1;color:#4a1688}}
 .web{{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:18px;font-weight:700;letter-spacing:4px;color:#4a1688}}
 .code{{position:absolute;bottom:28px;right:40px;font-size:12px;color:#9a8fb0;letter-spacing:1px}}
 </style></head><body>
@@ -82,6 +90,7 @@ body{{font-family:Montserrat,sans-serif;position:relative;background:linear-grad
 <div class="feats">{feats}</div>
 <div class="pod"></div>
 {imgs}
+{qrb}
 <div class="bt">{bar_title}</div><div class="bl"></div>
 <div class="bar">{bar}</div>
 <div class="web">WWW.MILANCABLES.COM</div>

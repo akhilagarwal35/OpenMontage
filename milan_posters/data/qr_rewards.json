@@ -1,0 +1,8 @@
+{
+ "_note": "Owner's rule (16 Dec 2026): posters for these products show 'scan the QR on the pack and get Rs X'. Amounts assumed from the owner's message order; confirm with the owner.",
+ "rules": [
+  {"name": "HOUSE WIRE", "match_title": ["HOUSE WIRE"], "amount": 30},
+  {"name": "MODULAR PLATE", "match_title": ["PLATE"], "amount": 50},
+  {"name": "LED LIGHTS", "match_category": ["LED LIGHTING PRODUCTS"], "match_title": ["LED"], "amount": 100}
+ ]
+}
