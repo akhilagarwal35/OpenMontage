@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-16-b
+
+| <a href="output/2026-12-16-b/p1/poster.jpg"><img src="output/2026-12-16-b/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-16-b/p2/poster.jpg"><img src="output/2026-12-16-b/p2/poster.jpg" width="260"></a> |
+|---|---|
+| **Milan Power Submersible Flat Cables**<br>Magazine Editorial | **30 W Street Light Lens Moden**<br>Spec-Sheet Infographic |
+
+[Prompts for this day](output/2026-12-16-b/prompts.md)
+
+
 ## 2026-12-16
 
 | <a href="output/2026-12-16/p1/poster.jpg"><img src="output/2026-12-16/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-16/p2/poster.jpg"><img src="output/2026-12-16/p2/poster.jpg" width="260"></a> |

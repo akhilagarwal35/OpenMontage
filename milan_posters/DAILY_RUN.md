@@ -20,6 +20,7 @@ This picks 2 random products from different categories. A product isn't repeated
 - **Milan Power logo TOP-LEFT, since-1987 badge TOP-RIGHT.**
 - The 15 posters in `reference_library/` are no longer used while `reference_master.jpg` exists.
 - Don't put a warranty on posters unless the owner asks.
+- `data/discontinued.json`: products the owner discontinued. `daily.py` never picks them. When the owner says a product is discontinued, add it there.
 
 ## 1b. Upscale photos (AI, free, on this machine)
 ```bash

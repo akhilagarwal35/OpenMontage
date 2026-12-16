@@ -72,5 +72,16 @@
    "corporate-white",
    "royal-purple"
   ]
+ },
+ {
+  "date": "2026-12-16-b",
+  "products": [
+   108,
+   202
+  ],
+  "styles": [
+   "editorial",
+   "infographic"
+  ]
  }
 ]

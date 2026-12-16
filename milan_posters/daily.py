@@ -67,6 +67,10 @@ N = 2  # owner's rule: 2 posters a day, different products
 
 
 def pick(products, history, rng):
+    stop = ROOT / "data" / "discontinued.json"  # owner said these are discontinued: never use
+    if stop.exists():
+        gone = {d["id"] for d in json.loads(stop.read_text())}
+        products = [p for p in products if p["id"] not in gone]
     used = {pid for day in history for pid in day["products"]}
     pool = [p for p in products if p["id"] not in used]
     if len(pool) < N:  # whole catalog done -> start a new round

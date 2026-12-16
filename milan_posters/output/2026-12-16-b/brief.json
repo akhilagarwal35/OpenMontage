@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-16-b",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "product": {
+    "id": 108,
+    "slug": "MTA4",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTA4",
+    "title": "MILAN POWER SUBMERSIBLE FLAT CABLES",
+    "category": "SUBMERSIBLE CABLES",
+    "code": "SUB0092",
+    "details": [
+     "Confirms to is 694: 2010",
+     "Mark - ISI Mark",
+     "Conductor - bright annealed 99.98% pure bare Copper",
+     "Flat cables for Submersible Pumps & Motors",
+     "Manufactured on extruded imported machinery",
+     "submersible cables are suitable to be used in underground, under-water or on wet surface"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//4bkP8slRMfGBsi1Bv6hN8hkmy19aHEiZkhwktSFr.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//a0WoQXlRC6Dqy5SYXhnOxaZzyvqqSBOPPaOwMnSV.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//ky4m9QTUvTW4fxd9EO7XoVJouoPE3egU7AgtJAon.jpg"
+    ]
+   },
+   "style": {
+    "id": "editorial",
+    "name": "Magazine Editorial",
+    "look": "Like a full-page ad in a business magazine: large photo panel taking 60% of the poster, a serif headline with a short persuasive line, small caption-style spec text, page-number style details.",
+    "palette": "paper white #FAFAF7, ink black #141414, brand purple #6B2391",
+    "fonts": "DM Serif Display / DM Sans",
+    "logo": "purple"
+   },
+   "angle": "Built for professional electricians and contractors",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg",
+    "p1/img3.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "product": {
+    "id": 202,
+    "slug": "MjAy",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjAy",
+    "title": "30 W STREET LIGHT LENS MODEN",
+    "category": "MILAN POWER LED STREET LIGHTS",
+    "code": "STL00050",
+    "details": [
+     "2 years warranty",
+     "Very Heavy Metal body",
+     "Unbreakable",
+     "0% replacement ratio gauranteed",
+     "105 lumens per watt",
+     "white color"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//L0bI0Pg1QAZyf8QVwLSCblVqLSDZahyKmSf23Ctp.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//63xj3Tob3UxxZ82kP6DWLzM58ZEujP1Gq92HP5ig.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//YXBGbA0hWkVFvF4lUPms8R2LXZAzhthQD4P5Fyr6.jpg"
+    ]
+   },
+   "style": {
+    "id": "infographic",
+    "name": "Spec-Sheet Infographic",
+    "look": "Clean infographic: product photo at top, then each specification shown as an icon tile (simple line icons drawn with CSS/SVG), with a clear 'Why choose Milan Power' strip. Very informative for dealers and electricians.",
+    "palette": "white, brand purple #6B2391, teal #12A4A0, light grey #F1F1F4",
+    "fonts": "Nunito Sans",
+    "logo": "purple"
+   },
+   "angle": "Premium quality at the right price",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg",
+    "p2/img3.jpg"
+   ]
+  }
+ ]
+}
