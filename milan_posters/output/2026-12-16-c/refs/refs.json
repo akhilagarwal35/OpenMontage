@@ -1,0 +1,20 @@
+[
+ {
+  "id": "master",
+  "url": "reference_master.jpg",
+  "title": "reference_master (owner's fixed layout)",
+  "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+  "saves": 0,
+  "topic": "library",
+  "file": "refs/ref1.jpg"
+ },
+ {
+  "id": "master",
+  "url": "reference_master.jpg",
+  "title": "reference_master (owner's fixed layout)",
+  "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+  "saves": 0,
+  "topic": "library",
+  "file": "refs/ref2.jpg"
+ }
+]

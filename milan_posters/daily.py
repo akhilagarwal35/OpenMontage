@@ -99,7 +99,7 @@ def prompt_for(p, style, angle, n_imgs, ref=None):
         ref_block = f"""DESIGN REFERENCE (owner-chosen poster from reference_library): {ref['file']}
 - Study it closely and recreate its LAYOUT as close as possible: big 2-line headline at the top (one word highlighted), a short tagline under it, the product large in the centre on a soft light floor with light diagonal panels, a row of 4-5 feature icons with labels and thin dividers, an AVAILABLE NOW / ENQUIRE NOW button and the website at the bottom.
 - COLOURS: use the Milan Power brand colours (deep purple #2a0b3d to #6B2391 at the top fading to white/lavender at the bottom, white text, a brighter purple #8e3fc8 highlight word), NOT the reference colours.
-- Milan Power logo at the TOP-LEFT and the official since-1987 badge at the TOP-RIGHT.
+- Milan Power logo at the TOP-LEFT and the official since-1987 badge at the TOP (centre); see DAILY_RUN.md 1a and master_template2.py.
 - Do NOT copy its brand, logo, text, people or photos; product photos and details come ONLY from the Milan Power catalog.
 - Use Aarohi (model) ONLY if the reference uses a person/model; otherwise make the poster without a model.
 

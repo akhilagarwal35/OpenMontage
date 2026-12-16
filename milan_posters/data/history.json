@@ -83,5 +83,16 @@
    "editorial",
    "infographic"
   ]
+ },
+ {
+  "date": "2026-12-16-c",
+  "products": [
+   49,
+   16
+  ],
+  "styles": [
+   "monochrome-accent",
+   "swiss-grid"
+  ]
  }
 ]

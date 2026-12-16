@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-16-c",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "product": {
+    "id": 49,
+    "slug": "NDk%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/NDk%3D",
+    "title": "10 W RUBY ADJUSTABLE PANEL ( RIM LESS )",
+    "category": "MILAN POWER ADJUSTABLE PANEL",
+    "code": "AGP00045",
+    "details": [
+     "BRAND - MILAN POWER",
+     "MODEL - RUBY",
+     "COLOR - RED / PINK / GREEN / BLUE / WHITE / WARM WHITE",
+     "Suitable for - Fall Ceiling Panel, Concealed Box, Deep Box",
+     "Features - 2 Years Warranty",
+     "Latest Rimless Design",
+     "110 lumes per watt",
+     "Only 0 to 1% Replacement Ratio guaranteed"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Xt94ExQLYXtiGPmm5pZPPPh3Yu3fM8Dk4rFESYQf.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//lnEEbIWrxvYA0m6I4wwbyRxlY7H3fEtOYPvVKhAJ.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//1CiyeF28WVuSy75IheWBS93VNnnKqA48KKSq15Ls.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//T2TdaXck7lAEF4UPmD852WDJKhairZgpv3X95Mvs.jpg"
+    ]
+   },
+   "style": {
+    "id": "monochrome-accent",
+    "name": "Monochrome + One Accent",
+    "look": "Black-and-white minimal layout, product photo shown in full colour as the only colourful element, one brand-purple accent bar, huge negative space, ultra-premium Apple-like restraint.",
+    "palette": "white #FFFFFF, black #000, grey #8A8A8A, purple #6B2391 accent only",
+    "fonts": "Inter (very light + very bold weights)",
+    "logo": "purple"
+   },
+   "angle": "Built for professional electricians and contractors",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg",
+    "p1/img3.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "product": {
+    "id": 16,
+    "slug": "MTY%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTY%3D",
+    "title": "9 W CONCEALED LED LIGHT ZOOM ( PC )",
+    "category": "MILAN POWER CONCEALED LIGHTS",
+    "code": "CLZ00013",
+    "details": [
+     "2 years warranty",
+     "110 lumens per watt",
+     "6 colors available - ( Cool white, warm white, red, blue, green & pink )"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//navrqq4QKp5bj7hhIXEO5FeeAIO4GJ2x8OWX5149.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//2R6qnN18UnZSy0MgBD3MAKZZiwVPccDLu8uoAfbu.jpg"
+    ]
+   },
+   "style": {
+    "id": "swiss-grid",
+    "name": "Swiss Grid Modernist",
+    "look": "Strict modernist grid, oversized bold headline set flush-left, product in a clean square block, numbered spec list, one strong colour block. Calm, intelligent, German-engineering mood.",
+    "palette": "off-white #F5F3EE, black #111, brand purple #6B2391, signal red #E63B2E used sparingly",
+    "fonts": "Archivo / Inter Tight",
+    "logo": "purple"
+   },
+   "angle": "Long life, zero compromise",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg"
+   ]
+  }
+ ]
+}

@@ -13,12 +13,13 @@ This picks 2 random products from different categories. A product isn't repeated
 - `output/<date>/pN/img1.jpg …`: the real catalog photos
 - `output/<date>/refs/ref1.jpg, ref2.jpg` + `refs.json`: copies of the owner's fixed layout `reference_master.jpg`. **Never fetch references from Pinterest or anywhere else** (owner's rule).
 
-## 1a. References (OWNER'S RULE, 15 Dec 2026)
+## 1a. References (OWNER'S RULE, 16 Dec 2026)
 - **Only 2 posters a day**, 2 different products (`daily.py` does this).
-- **Every poster follows ONE fixed layout: `reference_master.jpg`** (the owner's Nova Watch poster). Use `master_template.py` (`page(...)`) to build each `poster.html`, then tune the product position after looking at the render.
-- **Colours: Milan Power brand colours** (deep purple top fading to white, bright purple highlight word), NOT the reference colours.
-- **Milan Power logo TOP-LEFT, since-1987 badge TOP-RIGHT.**
-- The 15 posters in `reference_library/` are no longer used while `reference_master.jpg` exists.
+- **Every poster follows ONE fixed layout: `reference_master.jpg`** (the owner's Milan Power "M.S. Modular Box Grey" poster). Build each `poster.html` with `master_template2.py` (`page(...)`; see `output/2026-12-16-c/make.py` for a working example), then tune the product size/position after looking at the render.
+  - Logo `assets/logo_purple.png` top-left, since-1987 badge `assets/badge_1987.png` top-centre (both are the owner's official files, use as-is), purple hexagon top-right with one key catalog fact.
+  - Big purple headline left with a pill word, a black spec line, 4 feature rows (only catalog facts), product on the purple podium at the right, bottom bar: PERFECT FOR (from catalog "suitable for") or AVAILABLE COLOURS (if the catalog lists colours).
+  - Milan Power brand colours (purple + white).
+- The older layout `reference_master_nova.jpg` / `master_template.py` and the 15 posters in `reference_library/` are not used now.
 - Don't put a warranty on posters unless the owner asks.
 - `data/discontinued.json`: products the owner discontinued. `daily.py` never picks them. When the owner says a product is discontinued, add it there.
 

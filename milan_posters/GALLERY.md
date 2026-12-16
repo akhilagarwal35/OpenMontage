@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-16-c
+
+| <a href="output/2026-12-16-c/p1/poster.jpg"><img src="output/2026-12-16-c/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-16-c/p2/poster.jpg"><img src="output/2026-12-16-c/p2/poster.jpg" width="260"></a> |
+|---|---|
+| **10 W Ruby Adjustable Panel ( Rim Less )**<br>Monochrome + One Accent | **9 W Concealed Led Light Zoom ( Pc )**<br>Swiss Grid Modernist |
+
+[Prompts for this day](output/2026-12-16-c/prompts.md)
+
+
 ## 2026-12-16-b
 
 | <a href="output/2026-12-16-b/p1/poster.jpg"><img src="output/2026-12-16-b/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-16-b/p2/poster.jpg"><img src="output/2026-12-16-b/p2/poster.jpg" width="260"></a> |
