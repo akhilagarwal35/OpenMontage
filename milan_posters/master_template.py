@@ -14,6 +14,11 @@ Icons available: see ICON keys. Only catalog facts. Tune heroCss after looking a
 """
 from pathlib import Path
 ICON={
+'plug':'<path d="M18 6v10M30 6v10"/><path d="M12 16h24v8a12 12 0 0 1-24 0z"/><path d="M24 36v7"/>',
+'speaker':'<path d="M8 19h8l10-8v26l-10-8H8z"/><path d="M32 17a9 9 0 0 1 0 14M36 12a15 15 0 0 1 0 24"/>',
+'chat':'<path d="M7 10h34v22H22l-9 8v-8H7z"/><path d="M15 21h18"/>',
+'tool':'<path d="M30 8a9 9 0 0 0-9 12L8 33l7 7 13-13a9 9 0 0 0 12-9l-6 6-6-2-2-6z"/>',
+'pin':'<rect x="14" y="8" width="20" height="16" rx="3"/><path d="M19 24v16M29 24v16"/>',
 'drop':'<path d="M24 6c6 9 12 15 12 22a12 12 0 0 1-24 0c0-7 6-13 12-22z"/>',
 'sun':'<circle cx="24" cy="24" r="8"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M37 11l-4 4M15 33l-4 4"/>',
 'bolt':'<path d="M26 5L12 27h11l-3 16 16-23H25z"/>',

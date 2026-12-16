@@ -61,5 +61,16 @@
    "blueprint",
    "infographic"
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "products": [
+   158,
+   189
+  ],
+  "styles": [
+   "corporate-white",
+   "royal-purple"
+  ]
  }
 ]

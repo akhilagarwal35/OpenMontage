@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-16
+
+| <a href="output/2026-12-16/p1/poster.jpg"><img src="output/2026-12-16/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-16/p2/poster.jpg"><img src="output/2026-12-16/p2/poster.jpg" width="260"></a> |
+|---|---|
+| **Milan Power 2 Pin Top Alto ( Male Female )**<br>Corporate Clean White | **Milan Power Water Alarm Bell Orange**<br>Royal Purple Premium |
+
+[Prompts for this day](output/2026-12-16/prompts.md)
+
+
 ## 2026-12-15-b
 
 | <a href="output/2026-12-15-b/p1/poster.jpg"><img src="output/2026-12-15-b/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-15-b/p2/poster.jpg"><img src="output/2026-12-15-b/p2/poster.jpg" width="260"></a> |
