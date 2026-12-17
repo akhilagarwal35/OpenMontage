@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-17",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "qr_reward": 30,
+   "product": {
+    "id": 97,
+    "slug": "OTc%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/OTc%3D",
+    "title": "CROWN HOUSE WIRE",
+    "category": "MULTI STRAND HOUSE WIRE",
+    "code": "CRN010489",
+    "details": [
+     "Available in sizes :- 0.75 mm, 1.0 mm, 1.5 mm, 2.5 mm, 4.0 mm, 6.0 mm",
+     "Available in Color :- Red, Yellow, Blue, Green, White, Grey",
+     "100% Copper conductivity",
+     "Confirms to IS 694:1990",
+     "India's Advance FR insulated wire",
+     "Anti Rodent and Anti Termite",
+     "High flexibility due to uniform bunching",
+     "99.98% pure electrolytic grade copper with 60% extra annealing",
+     "High Insulation Resistance -"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//HbeLoHpCS8Jx2UeLspUeSqDdPmuRjrLoJBPY8ON5.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//khbm1O0JoUxfDadraJ8p79lX2H3lzNst6oJHd1sA.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Zd6h2K8aaP2hMg72CNc8vpx1q8Nzi5sqGrgbSY1r.jpg"
+    ]
+   },
+   "style": {
+    "id": "corporate-white",
+    "name": "Corporate Clean White",
+    "look": "Bright white background like a Siemens / Schneider Electric product launch. Huge product photo centred on white with a soft floor shadow, thin brand-purple lines, generous empty space, small precise sans-serif type.",
+    "palette": "white #FFFFFF, brand purple #6B2391, charcoal #1E1E24, light grey #F2F2F5",
+    "fonts": "Inter / Manrope",
+    "logo": "purple"
+   },
+   "angle": "Long life, zero compromise",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg",
+    "p1/img3.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "qr_reward": 30,
+   "product": {
+    "id": 268,
+    "slug": "MjY4",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjY4",
+    "title": "MEGA LINE HOUSE WIRE",
+    "category": "MULTI STRAND HOUSE WIRE",
+    "code": "",
+    "details": [
+     "Available in sizes :- 0.75 mm, 1.0 mm, 1.5 mm, 2.5 mm, 4.0 mm",
+     "Available in Color :- Red, Yellow, Blue, Green, White, Grey",
+     "100% Copper conductivity",
+     "Confirms to IS 694:1990",
+     "India's Advance FR insulated wire",
+     "Anti Rodent and Anti Termite",
+     "High flexibility due to uniform bunching",
+     "Triple layer in insulation provides better strength",
+     "99.98% pure electrolytic grade copper with 60% extra annealing",
+     "High Insulation Resistance"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//1wypZuBxnWR5kF71vxTFswNHQRNdDzy6j5D1zhVu.png"
+    ]
+   },
+   "style": {
+    "id": "infographic",
+    "name": "Spec-Sheet Infographic",
+    "look": "Clean infographic: product photo at top, then each specification shown as an icon tile (simple line icons drawn with CSS/SVG), with a clear 'Why choose Milan Power' strip. Very informative for dealers and electricians.",
+    "palette": "white, brand purple #6B2391, teal #12A4A0, light grey #F1F1F4",
+    "fonts": "Nunito Sans",
+    "logo": "purple"
+   },
+   "angle": "Smart choice for modern homes and offices",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg"
+   ]
+  }
+ ]
+}

@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-17
+
+| <a href="output/2026-12-17/p1/poster.jpg"><img src="output/2026-12-17/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-17/p2/poster.jpg"><img src="output/2026-12-17/p2/poster.jpg" width="260"></a> |
+|---|---|
+| **Crown House Wire**<br>Corporate Clean White | **Mega Line House Wire**<br>Spec-Sheet Infographic |
+
+[Prompts for this day](output/2026-12-17/prompts.md)
+
+
 ## 2026-12-16-d
 
 | <a href="output/2026-12-16-d/p1/poster.jpg"><img src="output/2026-12-16-d/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-16-d/p2/poster.jpg"><img src="output/2026-12-16-d/p2/poster.jpg" width="260"></a> |

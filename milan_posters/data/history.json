@@ -105,5 +105,16 @@
    "copper-warm",
    "swiss-grid"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "products": [
+   97,
+   268
+  ],
+  "styles": [
+   "corporate-white",
+   "infographic"
+  ]
  }
 ]
