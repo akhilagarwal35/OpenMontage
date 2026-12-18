@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-18",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "qr_reward": null,
+   "product": {
+    "id": 98,
+    "slug": "OTg%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/OTg%3D",
+    "title": "MILAN POWER MULTI-CORE COPPER CABLE",
+    "category": "COPPER CABLES",
+    "code": "MCC00022",
+    "details": [
+     "AVAILABLE SIZE - 2 CORE ROUND, 3 CORE ROUND, 4 CORE ROUND",
+     "NOMINAL AREA( Sq. mm) - 0.50 MM, 0.75 MM, 1.0 MM, 1.5 MM, 2.5 MM, 4.0 MM, 6.0 MM, 10.0 MM, 16.0 MM, 25.0 MM",
+     "LENGTH & COLORS - 90 MTR / WHITE AND BLACK",
+     "101% Conductivity",
+     "100% bunching",
+     "Working Voltage -1100 Volt",
+     "India's Advance insulated wire",
+     "100% electrolytic grade copper",
+     "Higher oxygen index of 30%,",
+     "Conductor -bright annnealed 99.97% pure bare copper"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//Q3t4YHOgeGxKeyaPdj7337f3MvX3nx7shZj8LTcu.jpg"
+    ]
+   },
+   "style": {
+    "id": "editorial",
+    "name": "Magazine Editorial",
+    "look": "Like a full-page ad in a business magazine: large photo panel taking 60% of the poster, a serif headline with a short persuasive line, small caption-style spec text, page-number style details.",
+    "palette": "paper white #FAFAF7, ink black #141414, brand purple #6B2391",
+    "fonts": "DM Serif Display / DM Sans",
+    "logo": "purple"
+   },
+   "angle": "Trust and safety for every home",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "qr_reward": null,
+   "product": {
+    "id": 99,
+    "slug": "OTk%3D",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/OTk%3D",
+    "title": "CROWN 2 CORE COPPER ROUND CABLES",
+    "category": "COPPER CABLES",
+    "code": "CR00032",
+    "details": [
+     "Model: CROWN SIZE :- 2 CORE",
+     "NOMINAL AREA :- 0.50 MM, 0.75 MM, 1.0 MM, 1.5 MM, 2.5 MM",
+     "COLOR :- WHITE OR BLACK",
+     "INTERNAL STRUCTURE :- PVC sheath + PVC insulation layer + pure copper conductor"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//JWDWZldEBHuRXez1X4YKWSyAwi1ESdST5vCYMJXm.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//XScwdATOOPVJNH3L3bUjbLMaHgWf4tbmjQjd5C49.jpg"
+    ]
+   },
+   "style": {
+    "id": "dark-tech",
+    "name": "Dark Tech Spotlight",
+    "look": "Near-black background, product lit like a hero shot with a neon purple/cyan edge glow, subtle grid lines, futuristic technical feel like a Philips / Havells smart-product ad.",
+    "palette": "black #0B0B12, purple #8E3BD1, cyan #29D3E0, white",
+    "fonts": "Space Grotesk / Inter",
+    "logo": "white"
+   },
+   "angle": "Power your projects with confidence",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg"
+   ]
+  }
+ ]
+}

@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-18
+
+| <a href="output/2026-12-18/p1/poster.jpg"><img src="output/2026-12-18/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-18/p2/poster.jpg"><img src="output/2026-12-18/p2/poster.jpg" width="260"></a> |
+|---|---|
+| **Milan Power Multi-Core Copper Cable**<br>Magazine Editorial | **Crown 2 Core Copper Round Cables**<br>Dark Tech Spotlight |
+
+[Prompts for this day](output/2026-12-18/prompts.md)
+
+
 ## 2026-12-17
 
 | <a href="output/2026-12-17/p1/poster.jpg"><img src="output/2026-12-17/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-17/p2/poster.jpg"><img src="output/2026-12-17/p2/poster.jpg" width="260"></a> |

@@ -116,5 +116,16 @@
    "corporate-white",
    "infographic"
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "products": [
+   98,
+   99
+  ],
+  "styles": [
+   "editorial",
+   "dark-tech"
+  ]
  }
 ]
