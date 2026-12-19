@@ -1,0 +1,105 @@
+{
+ "date": "2026-12-19",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "qr_reward": null,
+   "product": {
+    "id": 100,
+    "slug": "MTAw",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTAw",
+    "title": "CROWN 3 CORE COPPER ROUND CABLES",
+    "category": "COPPER CABLES",
+    "code": "CR00037",
+    "details": [
+     "MODEL :- CROWN",
+     "SIZE :- 3 CORE",
+     "NOMINAL AREA :- 0.50 MM, 0.75 MM, 1.0 MM, 1.5 MM, 2.5 MM",
+     "COLOR :- WHITE OR BLACK",
+     "INTERNAL STRUCTURE :- PVC sheath + PVC insulation layer + pure copper conductor"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//UtgLKvl4cxhgUbxyhoMAzhnk353PY9YGKNmFpvrA.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//jOZn07seeh4ArazOMIWTbLflodldbIkDlixN1UfJ.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//1DTRwgcZCfBOJaZrtbCnb5goB8r0TDTbnJeCBV1F.jpg"
+    ]
+   },
+   "style": {
+    "id": "glass-gradient",
+    "name": "Glassmorphism Gradient",
+    "look": "Soft mesh gradient background (purple, pink, light blue), frosted-glass cards holding the specs, product floating with a soft shadow. Modern app-style, Gen-Z friendly but premium.",
+    "palette": "purple #7B2FBE, pink #F15BB5, sky #9BD7FF, white glass rgba(255,255,255,0.25)",
+    "fonts": "Plus Jakarta Sans",
+    "logo": "white or purple, whichever reads better"
+   },
+   "angle": "Trust and safety for every home",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg",
+    "p1/img3.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "qr_reward": null,
+   "product": {
+    "id": 101,
+    "slug": "MTAx",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTAx",
+    "title": "BINNY SUPER FLAT COPPER TWIN CABLE",
+    "category": "COPPER CABLES",
+    "code": "BC00042",
+    "details": [
+     "MODEL :- BINNY",
+     "SIZE :- 2 CORE",
+     "LENGTH - 82 MTR",
+     "NOMINAL AREA :- 0.75 MM, 1.0 MM, 1.5 MM, 2.5 MM",
+     "COLOR :- WHITE OR BLACK",
+     "INTERNAL STRUCTURE :- PVC sheath + PVC insulation layer + pure copper conductor"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//IB1sQltczjw8JS2cC0Lb2voSkL4he764d6OZ2pnL.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//ejeqkBpNGNcxo8VKH6rybBmvFcYzf8YXzpKfQIni.jpg"
+    ]
+   },
+   "style": {
+    "id": "diagonal-energy",
+    "name": "Bold Diagonal Energy",
+    "look": "Dynamic diagonal split: purple slab cutting across a white canvas, product breaking out of the frame, motion-streak lines suggesting electricity and power. Energetic but still corporate.",
+    "palette": "brand purple #6B2391, electric yellow #FFD400, white, charcoal",
+    "fonts": "Barlow Condensed (headline) / Barlow",
+    "logo": "white on the purple area or purple on white"
+   },
+   "angle": "Dealer favourite: quality that sells itself",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg"
+   ]
+  }
+ ]
+}

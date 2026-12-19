@@ -127,5 +127,16 @@
    "editorial",
    "dark-tech"
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "products": [
+   100,
+   101
+  ],
+  "styles": [
+   "glass-gradient",
+   "diagonal-energy"
+  ]
  }
 ]
