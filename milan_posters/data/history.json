@@ -138,5 +138,16 @@
    "glass-gradient",
    "diagonal-energy"
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "products": [
+   269,
+   102
+  ],
+  "styles": [
+   "glass-gradient",
+   "infographic"
+  ]
  }
 ]

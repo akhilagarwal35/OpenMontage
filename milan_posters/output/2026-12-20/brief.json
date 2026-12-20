@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-20",
+ "brand": {
+  "name": "MILAN POWER",
+  "tagline": "Commitment For Safety",
+  "since": "SINCE 1987",
+  "website": "milancables.com",
+  "email": "ashok.agr.milan@gmail.com"
+ },
+ "posters": [
+  {
+   "slot": 1,
+   "qr_reward": null,
+   "product": {
+    "id": 269,
+    "slug": "MjY5",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MjY5",
+    "title": "MEGA LINE 2 CORE COPPER ROUND CABLES",
+    "category": "COPPER CABLES",
+    "code": "",
+    "details": [
+     "Model: CROWN SIZE :- 2 CORE",
+     "NOMINAL AREA :- 0.50 MM, 0.75 MM, 1.0 MM, 1.5 MM, 2.5 MM",
+     "COLOR :- WHITE OR BLACK",
+     "INTERNAL STRUCTURE :- PVC sheath + PVC insulation layer + pure copper conductor"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//rXx2Luq3FhmcYsg0TY5kIXs9dOxnQc0jOmSqcHDH.png",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//BN8aaFSAYxiCgNhEgIYTlQbOUljZpuADrWgC55rV.jpg"
+    ]
+   },
+   "style": {
+    "id": "glass-gradient",
+    "name": "Glassmorphism Gradient",
+    "look": "Soft mesh gradient background (purple, pink, light blue), frosted-glass cards holding the specs, product floating with a soft shadow. Modern app-style, Gen-Z friendly but premium.",
+    "palette": "purple #7B2FBE, pink #F15BB5, sky #9BD7FF, white glass rgba(255,255,255,0.25)",
+    "fonts": "Plus Jakarta Sans",
+    "logo": "white or purple, whichever reads better"
+   },
+   "angle": "Built for professional electricians and contractors",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref1.jpg"
+   },
+   "photos": [
+    "p1/img1.jpg",
+    "p1/img2.jpg"
+   ]
+  },
+  {
+   "slot": 2,
+   "qr_reward": null,
+   "product": {
+    "id": 102,
+    "slug": "MTAy",
+    "url": "https://milanweb.softwaredukaan.in/productdetails/MTAy",
+    "title": "MILAN POWER ALUMINIUM TWIN FLAT CABLES",
+    "category": "ALUMINIUM CABLES",
+    "code": "MAF0046",
+    "details": [
+     "MODEL - MILAN POWER",
+     "SIZE - 2 CORE",
+     "NOMINAL AREA - 1.5 MM, 2.5 MM, 4.0 MM, 6.0 MM, 10.0 MM, 12.0 MM, 16.0 MM",
+     "COLOR - BLACK",
+     "INTERNAL STRUCTURE - PVC sheath + PVC insulation layer Conductor -bright annealted 99.97% pure bar Aluminium"
+    ],
+    "images": [
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//OV32hQt6KdGA1wSQzXEPFUsi4hY8mgcVLf07tHBF.jpg",
+     "https://milanweb.softwaredukaan.in/uploads/products/thumbnail//m3Q7mUMXZsX2nPW8RpErmSiiiWc1PMUBsUUh4Hef.jpg"
+    ]
+   },
+   "style": {
+    "id": "infographic",
+    "name": "Spec-Sheet Infographic",
+    "look": "Clean infographic: product photo at top, then each specification shown as an icon tile (simple line icons drawn with CSS/SVG), with a clear 'Why choose Milan Power' strip. Very informative for dealers and electricians.",
+    "palette": "white, brand purple #6B2391, teal #12A4A0, light grey #F1F1F4",
+    "fonts": "Nunito Sans",
+    "logo": "purple"
+   },
+   "angle": "Dealer favourite: quality that sells itself",
+   "reference": {
+    "id": "master",
+    "url": "reference_master.jpg",
+    "title": "reference_master (owner's fixed layout)",
+    "image": "/home/user/OpenMontage/milan_posters/reference_master.jpg",
+    "saves": 0,
+    "topic": "library",
+    "file": "refs/ref2.jpg"
+   },
+   "photos": [
+    "p2/img1.jpg",
+    "p2/img2.jpg"
+   ]
+  }
+ ]
+}

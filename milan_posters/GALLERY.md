@@ -3,6 +3,15 @@
 Tap a poster to open the full-size image (2160×2700). Prompts are in each day's `prompts.md`.
 
 
+## 2026-12-20
+
+| <a href="output/2026-12-20/p1/poster.jpg"><img src="output/2026-12-20/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-20/p2/poster.jpg"><img src="output/2026-12-20/p2/poster.jpg" width="260"></a> |
+|---|---|
+| **Mega Line 2 Core Copper Round Cables**<br>Glassmorphism Gradient | **Milan Power Aluminium Twin Flat Cables**<br>Spec-Sheet Infographic |
+
+[Prompts for this day](output/2026-12-20/prompts.md)
+
+
 ## 2026-12-19
 
 | <a href="output/2026-12-19/p1/poster.jpg"><img src="output/2026-12-19/p1/poster.jpg" width="260"></a> | <a href="output/2026-12-19/p2/poster.jpg"><img src="output/2026-12-19/p2/poster.jpg" width="260"></a> |
